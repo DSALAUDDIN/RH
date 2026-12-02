@@ -12,12 +12,12 @@ import { breadcrumbs } from '@/lib/seo/schema';
 import implantOsstemKit from '@/assets/specialties/instruments/implant-osstem-kit.jpg';
 import alignerTrayClinic from '@/assets/specialties/instruments/aligner-tray-clinic.jpg';
 import bracesPliers from '@/assets/specialties/instruments/braces-orthodontic-pliers.jpg';
-import crownShadeGuide from '@/assets/specialties/instruments/crown-shofu-shade-guide.jpg';
 import fillingCompositeKit from '@/assets/specialties/instruments/filling-composite-kit.jpg';
 import rootCanalImg from '@/assets/specialties/root-canal.jpg';
 import gumCareImg from '@/assets/specialties/gum-care.jpg';
 import kidsCareImg from '@/assets/specialties/kids-care.jpg';
-import imagingImg from '@/assets/specialties/3d-imaging.jpg';
+import imagingImg from '@/assets/specialties/3d-imaging-real.jpg';
+import zirconiaCrownImg from '@/assets/specialties/zirconia-crown-real.png';
 import dentalTourismImg from '@/assets/specialties/dental_tourism.png';
 import surgeryImg from '@/assets/specialties/instruments/filling-polishing-handpiece.jpg';
 
@@ -77,8 +77,8 @@ const specialtiesData: SpecialtyCardItem[] = [
     desc: 'Ultra-strong, natural-looking monolithic and layered zirconia crowns crafted in our in-house master digital CAD/CAM lab.',
     path: '/specialties/zirconia',
     color: '#f59e0b',
-    image: crownShadeGuide,
-    equipmentBadge: 'Shofu Shade Guide',
+    image: zirconiaCrownImg,
+    equipmentBadge: 'In-House CAD/CAM Zirconia',
   },
   {
     id: 'root-canal',

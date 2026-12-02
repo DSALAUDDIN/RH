@@ -10,6 +10,8 @@ import './detail.css';
 
 /* Banner & clinical images */
 import imagingBanner from '@/assets/specialties/3d-imaging.jpg';
+import imagingReal from '@/assets/specialties/3d-imaging-real.jpg';
+import zirconiaCrownReal from '@/assets/specialties/zirconia-crown-real.png';
 import rootCanalBanner from '@/assets/specialties/root-canal.jpg';
 import gumCareBanner from '@/assets/specialties/gum-care.jpg';
 import kidsCareBanner from '@/assets/specialties/kids-care.jpg';
@@ -54,8 +56,13 @@ const specialtiesData: Record<string, SpecialtyDetail> = {
     title: 'Precision 3D Dental Imaging',
     category: 'Elite Diagnostics',
     tagline: 'Ultra-accurate 360° diagnostics — significantly lower dose than conventional CT',
-    bannerImg: imagingBanner,
+    bannerImg: imagingReal,
     gallery: [
+      {
+        img: imagingReal,
+        title: '3D Intraoral Digital Scanner',
+        caption: 'Real-time 3D digital arch scanning at RH Dental Care for pinpoint prosthetic and aligner precision.',
+      },
       {
         img: imagingBanner,
         title: 'Low-Dose 3D CBCT Scanner',
@@ -138,6 +145,12 @@ const specialtiesData: Record<string, SpecialtyDetail> = {
     tagline: 'Strong, natural-looking zirconia crowns',
     bannerImg: crownShadeGuide,
     gallery: [
+      {
+        img: zirconiaCrownReal,
+        title: 'Custom Milled Zirconia Crowns & Bridges',
+        caption:
+          'Multi-unit zirconia bridges and single crowns fabricated with natural occlusal anatomy and translucency.',
+      },
       {
         img: crownShadeGuide,
         title: 'Shofu Vintage Shade Guide',

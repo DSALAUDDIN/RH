@@ -27,7 +27,7 @@ import BranchCTA from '@/components/branch/BranchCTA';
 import './zirconia.css';
 
 import heroImg from '@/assets/specialties/zirconia_new.png';
-import zirconiaImg from '@/assets/specialties/zirconia.png';
+import zirconiaImg from '@/assets/specialties/zirconia-crown-real.png';
 import digitalImg from '@/assets/specialties/zirconia_digital_workflow.png';
 import RelatedGuidesCluster from '@/components/seo/RelatedGuidesCluster';
 
@@ -318,19 +318,20 @@ export default function ZirconiaCrownPage() {
         <div className="container">
           <div className="imp-what-grid">
             <FadeIn>
-              <div className="imp-what-img">
+              <div className="imp-what-img" style={{ background: '#000000' }}>
                 <Image
                   src={zirconiaImg}
-                  alt="Zirconia crown with a natural tooth-coloured finish"
+                  alt="Custom-milled zirconia crowns and multi-unit bridges at RH Dental Care"
                   fill
                   sizes="(max-width:1024px) 100vw, 50vw"
+                  style={{ objectFit: 'contain', padding: '1rem' }}
                 />
                 <div
                   className="imp-what-img-badge"
                   style={{
-                    background: 'rgba(0,115,230,0.12)',
-                    borderColor: 'rgba(0,115,230,0.25)',
-                    color: '#0073e6',
+                    background: 'rgba(15, 23, 42, 0.85)',
+                    borderColor: 'rgba(229, 184, 105, 0.45)',
+                    color: '#f6d289',
                   }}
                 >
                   <Star size={14} fill="currentColor" /> Made in our own lab

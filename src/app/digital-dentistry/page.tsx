@@ -32,7 +32,7 @@ import BranchCTA from '@/components/branch/BranchCTA';
 import RelatedGuidesCluster from '@/components/seo/RelatedGuidesCluster';
 
 import heroImg from '@/assets/specialties/3d-imaging_new.png';
-import scannerImg from '@/assets/specialties/imaging.png';
+import scannerImg from '@/assets/specialties/3d-imaging-real.jpg';
 
 /* Real clinical case images */
 import drMehedinImg from '@/assets/digital/dr_mehedi_digital.png';

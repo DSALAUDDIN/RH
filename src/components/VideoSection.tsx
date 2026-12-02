@@ -105,9 +105,9 @@ export default function VideoSection() {
           </h2>
 
           <p className="cinema-lead">
-            Explore our comprehensive multidisciplinary center in Banasree. Equipped with Carl Zeiss
-            dental operating microscopes, 3 sterile surgery operating theatres, and complete family
-            care.
+            Explore our comprehensive multidisciplinary center in Banasree. Equipped with dental
+            operating microscopes, multiple sterile surgical operating theatres (8 dental units),
+            and complete family care.
           </p>
         </div>
 
@@ -190,14 +190,14 @@ export default function VideoSection() {
           <div className="theater-bottom-scrim" onClick={(e) => e.stopPropagation()}>
             <div className="theater-scrim-info">
               <span className="theater-kicker blue">
-                Multidisciplinary Center · House 20, Road 2, Block C, Banasree
+                Multidisciplinary Center · {BRANCHES.banasree.streetAddress}
               </span>
               <h3 className="theater-location-title">
-                Carl Zeiss Microscopic Center &amp; 3 Surgery OTs
+                Microscopic Center &amp; Multiple Surgery OTs
               </h3>
               <p className="theater-location-sub">
                 Single-visit microscopic root canal therapy, hospital-grade Class-B sterilization,
-                and dedicated oral surgery suites for complex treatments.
+                and 8 dental units with dedicated oral surgery suites for complex treatments.
               </p>
             </div>
 
@@ -231,11 +231,11 @@ export default function VideoSection() {
         <div className="cinema-features-strip">
           <div className="feature-pill-item">
             <Microscope size={15} className="feature-pill-icon blue" />
-            <span>Carl Zeiss Dental Operating Microscope</span>
+            <span>Dental Operating Microscope</span>
           </div>
           <div className="feature-pill-item">
             <Stethoscope size={15} className="feature-pill-icon blue" />
-            <span>3 Sterile Surgical Operating Theatres</span>
+            <span>Multiple Sterile OTs · 8 Dental Units</span>
           </div>
           <div className="feature-pill-item">
             <CheckCircle2 size={15} className="feature-pill-icon blue" />

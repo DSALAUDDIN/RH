@@ -31,6 +31,7 @@ export default function Home() {
       <BananiLuxuryShowcase />
       <Specialties />
       <DhakaAuthoritySection />
+      <BananiLuxuryShowcase />
       <VideoSection />
       <ClinicGallery />
 
