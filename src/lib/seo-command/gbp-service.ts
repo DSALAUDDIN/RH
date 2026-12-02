@@ -12,8 +12,8 @@ export async function fetchBranchGbpMetrics(
   const branchName = branchId === 'banani' ? 'Banani Private Suite' : 'Banasree Dental Center';
   const branchAddress =
     branchId === 'banani'
-      ? 'Level 7, B&B Empire, Plot 116, Road 11, Block E, Banani'
-      : 'House 15, Road 4, Block C (Main Road), Banasree';
+      ? 'Level 7, B&B Empire, Plot 116, Road 11, Banani, Dhaka 1213'
+      : '1st floor, House 42, Road 8, Block C, Banasree, Rampura, Dhaka 1219';
 
   const defaultResult: LocalBranchMetrics = {
     branchId,

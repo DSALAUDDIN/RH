@@ -46,8 +46,8 @@ export const branchUtilityGuides: AuthorityGuide[] = [
           'Road 11 is easily accessible from Gulshan-2, Mohakhali, and the Airport Road via Kemal Ataturk Avenue. Dedicated elevator access takes patients directly to Level 7.',
         ],
         keyPoints: [
-          'Address: B&B Empire, Level 7, Plot 116, Road 11, Block E, Banani, Dhaka-1213.',
-          'Phone: +880 1711-066556 / WhatsApp: +880 1819-216656.',
+          'Address: Level 7, B&B Empire, Plot 116, Road 11, Banani, Dhaka-1213.',
+          'Phone / WhatsApp: 01721-367622 (+8801721367622).',
           'Atmosphere: Calm, private consultation suites designed for executive, diaspora, and aesthetic dentistry patients.',
         ],
       },
@@ -94,19 +94,19 @@ export const branchUtilityGuides: AuthorityGuide[] = [
     metaDescription:
       'Complete guide for visiting RH Dental Banasree on Main Road, Block C: family-friendly facility, verified location, operating hours, and booking contacts.',
     quickAnswer:
-      'RH Dental Care Banasree is our comprehensive multi-operatory family dental center located on House 15, Road 4, Block C (Main Road), Banasree, Rampura, Dhaka-1219. Operating daily from 9:00 am to 10:00 pm, it provides accessible specialist and family dental care.',
+      'RH Dental Care Banasree is our comprehensive multi-operatory family dental center located on 1st floor, House 42, Road 8, Block C, Banasree, Rampura, Dhaka-1219. Operating 3:30 pm to 10:00 pm (Closed Thursday), it provides accessible specialist and family dental care.',
     readingTimeMinutes: 5,
     sections: [
       {
         heading: 'Location and Landmark Directions in Banasree',
         paragraphs: [
-          'Our Banasree branch is conveniently situated along the bustling Banasree Main Road, directly opposite the Farazy Hospital / Block C commercial axis. The verified address is House 15, Road 4, Block C, Banasree, Rampura, Dhaka-1219.',
+          'Our Banasree branch is conveniently situated in Block C, Banasree, Rampura. The verified address is 1st floor, House 42, Road 8, Block C, Banasree, Rampura, Dhaka-1219.',
           'The clinic is easily reached by rickshaw, rideshare, or car from Rampura, Khilgaon, Aftabnagar, Malibagh, and Basabo.',
         ],
         keyPoints: [
-          'Address: House 15, Road 4, Block C, Banasree, Rampura, Dhaka-1219.',
-          'Operating hours: Daily 9:00 am – 10:00 pm.',
-          'Phone: +880 1819-216656 / +880 1971-066556.',
+          'Address: 1st floor, House 42, Road 8, Block C, Banasree, Rampura, Dhaka-1219.',
+          'Operating hours: 3:30 pm – 10:00 pm (Closed Thursday).',
+          'Phone: 01775-227902 (+8801775227902).',
           'Services: Comprehensive multi-chair facility equipped for root canals, implants, pediatric dentistry, and digital radiography.',
         ],
       },
