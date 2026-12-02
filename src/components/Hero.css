@@ -1,7 +1,7 @@
 /* Home hero */
 
 .hero-v5 {
-  font-family: 'Plus Jakarta Sans', var(--font-family-base, sans-serif);
+  font-family: var(--font-family-base, 'Inter', sans-serif);
   position: relative;
   min-height: 100dvh;
   width: 100%;

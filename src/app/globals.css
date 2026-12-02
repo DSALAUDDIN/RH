@@ -30,9 +30,9 @@
   --rh-accent: var(--rh-banasree);
 
   /* Typography tokens (global, on :root) */
-  --font-family-base: var(--font-body), 'Geist', system-ui, -apple-system, sans-serif;
-  --font-family-header: var(--font-display), 'Bricolage Grotesque', system-ui, sans-serif;
-  --font-family-ui: var(--font-inter), system-ui, sans-serif;
+  --font-family-base: var(--font-body), var(--font-bn), 'Inter', system-ui, -apple-system, sans-serif;
+  --font-family-header: var(--font-display), var(--font-bn), 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-family-ui: var(--font-body), var(--font-bn), 'Inter', system-ui, sans-serif;
 
   /* Font sizes — fluid type scale */
   --text-xs: clamp(0.72rem, 1.5vw, 0.8rem);
@@ -146,18 +146,18 @@ h4,
 h5,
 h6 {
   font-family: var(--font-family-header);
-  font-weight: 800;
-  line-height: 1.1;
+  font-weight: 700;
+  line-height: 1.15;
   margin-bottom: var(--space-4);
   color: hsl(var(--foreground));
-  letter-spacing: -0.035em;
+  letter-spacing: -0.025em;
   text-wrap: balance;
 }
 
 h1 {
   font-size: var(--text-5xl);
-  font-weight: 900;
-  letter-spacing: -0.04em;
+  font-weight: 800;
+  letter-spacing: -0.03em;
 }
 h2 {
   font-size: var(--text-4xl);

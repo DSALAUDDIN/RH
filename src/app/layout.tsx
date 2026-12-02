@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from 'next';
-import { Bricolage_Grotesque, Geist, Hind_Siliguri, Inter } from 'next/font/google';
+import { Plus_Jakarta_Sans, Inter, Hind_Siliguri } from 'next/font/google';
 import { cookies } from 'next/headers';
 import './tokens.css';
 import './globals.css';
@@ -12,27 +12,23 @@ import { SITE } from '@/config/site';
 import { BRANCH_COOKIE } from '@/lib/branch-cookie';
 import { isBranchId } from '@/lib/branches';
 
-const displayFont = Bricolage_Grotesque({
+const displayFont = Plus_Jakarta_Sans({
   subsets: ['latin'],
+  weight: ['500', '600', '700', '800'],
   variable: '--font-display',
   display: 'swap',
 });
 
-const bodyFont = Geist({
+const bodyFont = Inter({
   subsets: ['latin'],
+  weight: ['400', '500', '600', '700'],
   variable: '--font-body',
-  display: 'swap',
-});
-
-const uiFont = Inter({
-  subsets: ['latin'],
-  variable: '--font-inter',
   display: 'swap',
 });
 
 const bengaliFont = Hind_Siliguri({
   subsets: ['bengali', 'latin'],
-  weight: ['400', '500', '600'],
+  weight: ['400', '500', '600', '700'],
   variable: '--font-bn',
   display: 'swap',
 });
@@ -123,7 +119,7 @@ export default async function RootLayout({ children }: Readonly<{ children: Reac
   return (
     <html
       lang={SITE.language}
-      className={`${displayFont.variable} ${bodyFont.variable} ${uiFont.variable} ${bengaliFont.variable}`}
+      className={`${displayFont.variable} ${bodyFont.variable} ${bengaliFont.variable}`}
       data-branch={initialBranch ?? undefined}
       suppressHydrationWarning
     >

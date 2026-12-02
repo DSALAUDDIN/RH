@@ -64,8 +64,8 @@
   --rh-cta: linear-gradient(135deg, #008cff 0%, #0073e6 55%, #005bb7 100%);
 
   /* Type */
-  --rh-font-display: var(--font-display), 'Bricolage Grotesque', system-ui, sans-serif;
-  --rh-font-body: var(--font-body), 'Geist', system-ui, -apple-system, sans-serif;
+  --rh-font-display: var(--font-display), var(--font-bn), 'Plus Jakarta Sans', system-ui, sans-serif;
+  --rh-font-body: var(--font-body), var(--font-bn), 'Inter', system-ui, -apple-system, sans-serif;
   --rh-font-bn: var(--font-bn), 'Hind Siliguri', system-ui, sans-serif;
 
   --rh-step--1: clamp(0.82rem, 0.79rem + 0.15vw, 0.9rem);
