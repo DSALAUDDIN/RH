@@ -1,6 +1,7 @@
 import { Metadata } from 'next';
 import { prisma } from '@/lib/prisma';
 import VideoGallery from '@/components/VideoGallery';
+import BeforeAfter from '@/components/BeforeAfter';
 import { pageMeta } from '@/lib/seo/metadata';
 
 export const metadata: Metadata = pageMeta({
@@ -66,6 +67,9 @@ export default async function ReviewsPage() {
       </section>
       {/* Video Reviews Section */}
       <VideoGallery videos={videoReviews} />
+
+      {/* Clinical Before & After Outcomes */}
+      <BeforeAfter />
 
       {/* Leave a Review CTA - Dual Branch & Modern Theme */}
       <section

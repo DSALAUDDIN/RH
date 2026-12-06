@@ -1320,11 +1320,12 @@ export default function TreatmentsPage() {
               transition={{ duration: 0.5, delay: 0.3 }}
               className="tr-case-card"
             >
-              <div className="tr-case-img-box">
+              <div className="tr-case-img-box" style={{ background: '#cbd5e1' }}>
                 <img
-                  src="/assets/cases/professional-teeth-whitening.png"
-                  alt="Professional Teeth Whitening - RH Dental Care"
+                  src="/assets/cases/teeth-whitening-before-after.png"
+                  alt="Professional Teeth Whitening Before and After - RH Dental Care"
                   loading="lazy"
+                  style={{ objectFit: 'contain' }}
                 />
                 <span className="tr-case-branch">Banasree · Banani</span>
               </div>

@@ -14,7 +14,7 @@ import dentalTourismImg from '../assets/specialties/dental_tourism.png';
 /* Authentic Clinical Instrument Photos */
 import alignerTrayClinic from '../assets/specialties/instruments/aligner-tray-clinic.jpg';
 import implantOsstemKit from '../assets/specialties/instruments/implant-osstem-kit.jpg';
-import crownShadeGuide from '../assets/specialties/instruments/crown-shofu-shade-guide.jpg';
+import zirconiaCrownMirror from '../assets/specialties/zirconia-crown-mirror.jpg';
 import bracesPliers from '../assets/specialties/instruments/braces-orthodontic-pliers.jpg';
 import fillingCompositeKit from '../assets/specialties/instruments/filling-composite-kit.jpg';
 
@@ -38,7 +38,7 @@ const clinicsBanners = [
   {
     title: 'Zirconia Smile Design',
     desc: 'Natural-looking zirconia crowns and veneers crafted in our on-site master digital lab — strong, biocompatible and aesthetically precise.',
-    image: crownShadeGuide,
+    image: zirconiaCrownMirror,
     category: 'Aesthetics',
     featured: false,
     slug: '/zirconia-crown',

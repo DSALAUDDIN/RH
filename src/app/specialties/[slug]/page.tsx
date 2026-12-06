@@ -12,6 +12,7 @@ import './detail.css';
 import imagingBanner from '@/assets/specialties/3d-imaging.jpg';
 import imagingReal from '@/assets/specialties/3d-imaging-real.jpg';
 import zirconiaCrownReal from '@/assets/specialties/zirconia-crown-real.png';
+import zirconiaCrownMirror from '@/assets/specialties/zirconia-crown-mirror.jpg';
 import rootCanalBanner from '@/assets/specialties/root-canal.jpg';
 import gumCareBanner from '@/assets/specialties/gum-care.jpg';
 import kidsCareBanner from '@/assets/specialties/kids-care.jpg';
@@ -143,8 +144,14 @@ const specialtiesData: Record<string, SpecialtyDetail> = {
     title: 'Premium Zirconia Restoration',
     category: 'Prosthetics',
     tagline: 'Strong, natural-looking zirconia crowns',
-    bannerImg: crownShadeGuide,
+    bannerImg: zirconiaCrownMirror,
     gallery: [
+      {
+        img: zirconiaCrownMirror,
+        title: 'Precision Molar Zirconia Crown',
+        caption:
+          'Custom-finished zirconia molar crown inspected under clinical magnification at RH Dental Care.',
+      },
       {
         img: zirconiaCrownReal,
         title: 'Custom Milled Zirconia Crowns & Bridges',

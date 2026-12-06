@@ -214,6 +214,83 @@ export default function BeforeAfter() {
               </Link>
             </div>
           </motion.div>
+
+          {/* Case 3: Teeth Whitening Before & After */}
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ delay: 0.2 }}
+            style={{
+              background: '#fff',
+              borderRadius: '24px',
+              overflow: 'hidden',
+              boxShadow: '0 10px 30px rgba(0,0,0,0.05)',
+              border: '1px solid #e2e8f0',
+            }}
+          >
+            <div style={{ position: 'relative', width: '100%', height: '280px', background: '#cbd5e1' }}>
+              <Image
+                src="/assets/cases/teeth-whitening-before-after.png"
+                alt="Professional Teeth Whitening Before and After at RH Dental Care"
+                fill
+                style={{ objectFit: 'contain' }}
+              />
+              <div
+                style={{
+                  position: 'absolute',
+                  top: '16px',
+                  right: '16px',
+                  background: 'rgba(255,255,255,0.92)',
+                  padding: '6px 14px',
+                  borderRadius: '50px',
+                  fontSize: '0.75rem',
+                  fontWeight: 800,
+                  color: '#0f172a',
+                  backdropFilter: 'blur(4px)',
+                }}
+              >
+                Real Clinical Case
+              </div>
+            </div>
+            <div style={{ padding: '2rem' }}>
+              <h3
+                style={{
+                  fontSize: '1.25rem',
+                  fontWeight: 800,
+                  color: '#0f172a',
+                  marginBottom: '0.5rem',
+                }}
+              >
+                Professional Teeth Whitening
+              </h3>
+              <p
+                style={{
+                  color: '#64748b',
+                  fontSize: '0.95rem',
+                  lineHeight: 1.6,
+                  marginBottom: '1.5rem',
+                }}
+              >
+                Visible multi-shade brightening achieved safely under clinical gingival protection
+                at our Banasree and Banani centers.
+              </p>
+              <Link
+                href="/treatments"
+                style={{
+                  color: '#0284c7',
+                  fontWeight: 700,
+                  display: 'inline-flex',
+                  alignItems: 'center',
+                  gap: '6px',
+                  fontSize: '0.95rem',
+                  textDecoration: 'none',
+                }}
+              >
+                Explore Cosmetic Care <ArrowRight size={16} />
+              </Link>
+            </div>
+          </motion.div>
         </div>
       </div>
     </section>
