@@ -328,6 +328,133 @@ export default function OrthodonticsPage() {
         </div>
       </section>
 
+      {/* Happy Clear Aligner Patients — Featured Showcase */}
+      <section
+        className="imp-section"
+        style={{
+          background: 'linear-gradient(180deg, #04091a 0%, #0b152c 100%)',
+          borderTop: '1px solid rgba(255,255,255,0.06)',
+          borderBottom: '1px solid rgba(255,255,255,0.06)',
+        }}
+      >
+        <div className="container">
+          <FadeIn>
+            <div className="imp-section-header">
+              <span
+                className="imp-label"
+                style={{
+                  background: 'rgba(99,102,241,0.16)',
+                  borderColor: 'rgba(129,140,248,0.38)',
+                  color: '#c7d2fe',
+                }}
+              >
+                <Smile size={14} /> Happy Aligner Patients
+              </span>
+              <h2 className="imp-title" style={{ color: '#ffffff' }}>
+                Real Clear Aligner{' '}
+                <span
+                  style={{
+                    background: 'linear-gradient(135deg, #c7d2fe, #818cf8)',
+                    WebkitBackgroundClip: 'text',
+                    WebkitTextFillColor: 'transparent',
+                    backgroundClip: 'text',
+                  }}
+                >
+                  Patients at RH Dental Care
+                </span>
+              </h2>
+              <p className="imp-subtitle" style={{ color: '#94a3b8' }}>
+                Patients receiving their custom Smilealign clear aligner kits directly from Dr. Hasan
+                Mehedi and Dr. Shimia across our Banani and Banasree centers.
+              </p>
+            </div>
+          </FadeIn>
+
+          <div
+            style={{
+              display: 'grid',
+              gridTemplateColumns: 'repeat(auto-fit, minmax(290px, 1fr))',
+              gap: '2rem',
+            }}
+          >
+            {[
+              {
+                img: alignerPatient1,
+                badge: 'Smilealign · Banani / Banasree',
+                title: 'Custom Aligner Handover · Dr. Hasan Mehedi',
+                alt: 'Happy patient receiving custom Smilealign clear aligner kit from Dr. Hasan Mehedi at RH Dental Care',
+              },
+              {
+                img: alignerPatient2,
+                badge: 'Smilealign · Consultation & Kit',
+                title: 'Aligner Consultation & Kit · Dr. Shimia',
+                alt: 'Happy patient with Dr. Shimia holding Smilealign clear aligner kit at RH Dental Care reception',
+              },
+              {
+                img: alignerPatient3,
+                badge: 'Smilealign · 3D Digital Plan',
+                title: 'Digital Smilealign Start · Dr. Hasan Mehedi',
+                alt: 'Patient starting clear aligner orthodontic treatment with Dr. Hasan Mehedi at RH Dental Care',
+              },
+            ].map((item, idx) => (
+              <FadeIn key={item.title} delay={idx * 0.1}>
+                <div
+                  style={{
+                    background: 'rgba(15, 23, 42, 0.85)',
+                    borderRadius: '22px',
+                    overflow: 'hidden',
+                    border: '1px solid rgba(148, 163, 184, 0.18)',
+                    boxShadow: '0 20px 50px rgba(0, 0, 0, 0.45)',
+                  }}
+                >
+                  <div
+                    style={{
+                      position: 'relative',
+                      width: '100%',
+                      aspectRatio: '4 / 5',
+                      background: '#0b1326',
+                    }}
+                  >
+                    <Image
+                      src={item.img}
+                      alt={item.alt}
+                      fill
+                      sizes="(max-width: 768px) 100vw, 33vw"
+                      style={{ objectFit: 'contain' }}
+                    />
+                  </div>
+                  <div style={{ padding: '1.25rem 1.4rem' }}>
+                    <span
+                      style={{
+                        display: 'inline-block',
+                        fontSize: '0.72rem',
+                        fontWeight: 700,
+                        textTransform: 'uppercase',
+                        letterSpacing: '0.06em',
+                        color: '#a5b4fc',
+                        marginBottom: '0.35rem',
+                      }}
+                    >
+                      {item.badge}
+                    </span>
+                    <h3
+                      style={{
+                        fontSize: '1.05rem',
+                        fontWeight: 700,
+                        color: '#ffffff',
+                        margin: 0,
+                      }}
+                    >
+                      {item.title}
+                    </h3>
+                  </div>
+                </div>
+              </FadeIn>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* Orthodontic packages */}
       <section className="imp-section imp-section-white">
         <div className="container">
@@ -927,104 +1054,6 @@ export default function OrthodonticsPage() {
               ))}
             </div>
           </FadeIn>
-        </div>
-      </section>
-
-      {/* Happy Clear Aligner Patients */}
-      <section className="imp-section imp-section-light">
-        <div className="container">
-          <FadeIn>
-            <div className="imp-section-header">
-              <span className="imp-label">
-                <Smile size={14} /> Happy Aligner Patients
-              </span>
-              <h2 className="imp-title">
-                Real Clear Aligner{' '}
-                <span
-                  className="imp-accent"
-                  style={{
-                    background: 'linear-gradient(135deg, #6366f1, #4f46e5)',
-                    WebkitBackgroundClip: 'text',
-                    WebkitTextFillColor: 'transparent',
-                    backgroundClip: 'text',
-                  }}
-                >
-                  Journeys at RH Dental Care
-                </span>
-              </h2>
-              <p className="imp-subtitle">
-                Patients starting their custom Smilealign clear aligner kits with Dr. Hasan Mehedi
-                and Dr. Shimia across our Banani and Banasree centers.
-              </p>
-            </div>
-          </FadeIn>
-
-          <div
-            style={{
-              display: 'grid',
-              gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))',
-              gap: '1.75rem',
-            }}
-          >
-            {[
-              {
-                img: alignerPatient1,
-                title: 'Custom Aligner Handover · Dr. Hasan Mehedi',
-                alt: 'Happy patient receiving custom Smilealign clear aligner kit from Dr. Hasan Mehedi at RH Dental Care',
-              },
-              {
-                img: alignerPatient2,
-                title: 'Aligner Consultation & Kit · Dr. Shimia',
-                alt: 'Happy patient with Dr. Shimia holding Smilealign clear aligner kit at RH Dental Care reception',
-              },
-              {
-                img: alignerPatient3,
-                title: 'Digital Smilealign Start · RH Dental Care',
-                alt: 'Patient starting clear aligner orthodontic treatment with Dr. Hasan Mehedi at RH Dental Care',
-              },
-            ].map((item, idx) => (
-              <FadeIn key={item.title} delay={idx * 0.1}>
-                <div
-                  style={{
-                    background: '#ffffff',
-                    borderRadius: '20px',
-                    overflow: 'hidden',
-                    border: '1px solid #e2e8f0',
-                    boxShadow: '0 10px 30px rgba(15, 23, 42, 0.06)',
-                  }}
-                >
-                  <div
-                    style={{
-                      position: 'relative',
-                      width: '100%',
-                      aspectRatio: '4 / 5',
-                      background: '#f1f5f9',
-                    }}
-                  >
-                    <Image
-                      src={item.img}
-                      alt={item.alt}
-                      fill
-                      sizes="(max-width: 768px) 100vw, 33vw"
-                      style={{ objectFit: 'cover', objectPosition: 'top center' }}
-                    />
-                  </div>
-                  <div style={{ padding: '1.15rem 1.35rem' }}>
-                    <h3
-                      style={{
-                        fontSize: '1rem',
-                        fontWeight: 700,
-                        color: '#0f172a',
-                        margin: 0,
-                      }}
-                    >
-                      {item.title}
-                    </h3>
-                  </div>
-                </div>
-              </FadeIn>
-            ))}
-          </div>
         </div>
       </section>
 

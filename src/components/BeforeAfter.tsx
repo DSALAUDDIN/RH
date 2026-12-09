@@ -229,7 +229,7 @@ export default function BeforeAfter() {
               border: '1px solid #e2e8f0',
             }}
           >
-            <div style={{ position: 'relative', width: '100%', height: '280px', background: '#cbd5e1' }}>
+            <div style={{ position: 'relative', width: '100%', height: '380px', background: '#0f172a' }}>
               <Image
                 src="/assets/cases/teeth-whitening-before-after.png"
                 alt="Professional Teeth Whitening Before and After at RH Dental Care"
