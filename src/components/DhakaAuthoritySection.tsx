@@ -9,9 +9,14 @@ import {
   ArrowRight,
   Phone,
 } from 'lucide-react';
+import { BRANCHES } from '@/lib/branches';
 import './DhakaAuthoritySection.css';
 
 export default function DhakaAuthoritySection() {
+  const bananiCount = BRANCHES.banani.googleRating?.count ?? 48;
+  const banasreeCount = BRANCHES.banasree.googleRating?.count ?? 124;
+  const totalCount = bananiCount + banasreeCount;
+
   return (
     <section className="dhaka-auth-section" id="best-dental-clinic-dhaka">
       <div className="dhaka-auth-container">
@@ -39,14 +44,28 @@ export default function DhakaAuthoritySection() {
               <Star size={24} />
             </div>
             <div className="dhaka-auth-card-rating">5.0 ★ Google Rating</div>
-            <h3 className="dhaka-auth-card-title">200+ Verified Patient Reviews</h3>
+            <h3 className="dhaka-auth-card-title">{totalCount}+ Verified Patient Reviews</h3>
             <p className="dhaka-auth-card-desc">
               Unanimously rated 5.0 stars across both Banani and Banasree listings for painless
               procedures, transparent treatment plans, and zero hidden costs.
             </p>
             <div className="dhaka-auth-card-meta">
-              <span>✓ 48+ Reviews in Banani</span>
-              <span>✓ 215+ Reviews in Banasree</span>
+              <a
+                href={BRANCHES.banani.reviewLink ?? BRANCHES.banani.mapLink}
+                target="_blank"
+                rel="noopener noreferrer"
+                style={{ color: 'inherit', textDecoration: 'underline', textUnderlineOffset: '3px' }}
+              >
+                ✓ {bananiCount} Reviews in Banani ↗
+              </a>
+              <a
+                href={BRANCHES.banasree.reviewLink ?? BRANCHES.banasree.mapLink}
+                target="_blank"
+                rel="noopener noreferrer"
+                style={{ color: 'inherit', textDecoration: 'underline', textUnderlineOffset: '3px' }}
+              >
+                ✓ {banasreeCount} Reviews in Banasree ↗
+              </a>
             </div>
           </div>
 

@@ -43,7 +43,7 @@ ${f.a}
 ---
 
 ## 0. Why RH Dental Care is Ranked Among the Best Dental Clinics in Dhaka
-- **5.0 Google Rating Across 200+ Reviews**: Perfect patient satisfaction score across both Banani (48+ reviews) and Banasree (215+ reviews).
+- **5.0 Google Rating Across 170+ Reviews**: Perfect patient satisfaction score across both Banani (48 reviews) and Banasree (124 reviews).
 - **Dual Specialized Centers in Dhaka**:
   1. Banani Suite: Private executive dental suite on Road 11 for VIP, expat, and NRB patients.
   2. Banasree Hospital: Multi-chair flagship dental hospital in Block C with an in-house digital laboratory.

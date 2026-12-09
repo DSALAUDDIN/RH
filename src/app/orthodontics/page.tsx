@@ -37,6 +37,9 @@ import heroImg from '@/assets/ortho/ortho-hero.jpg';
 import invisalignFlyer from '@/assets/ortho/invisalign_flyer.png';
 import bracesProgress from '@/assets/ortho/braces_progress.png';
 import clinicActionImg from '@/assets/ortho/ortho-lab.jpg';
+import alignerPatient1 from '@/assets/ortho/aligner-patient-1.jpg';
+import alignerPatient2 from '@/assets/ortho/aligner-patient-2.jpg';
+import alignerPatient3 from '@/assets/ortho/aligner-patient-3.jpg';
 import JsonLd from '@/components/seo/JsonLd';
 import { faqSchema, publishedFaq } from '@/lib/seo/schema';
 import { orthodonticsFaq } from '@/lib/treatment-faq';
@@ -924,6 +927,104 @@ export default function OrthodonticsPage() {
               ))}
             </div>
           </FadeIn>
+        </div>
+      </section>
+
+      {/* Happy Clear Aligner Patients */}
+      <section className="imp-section imp-section-light">
+        <div className="container">
+          <FadeIn>
+            <div className="imp-section-header">
+              <span className="imp-label">
+                <Smile size={14} /> Happy Aligner Patients
+              </span>
+              <h2 className="imp-title">
+                Real Clear Aligner{' '}
+                <span
+                  className="imp-accent"
+                  style={{
+                    background: 'linear-gradient(135deg, #6366f1, #4f46e5)',
+                    WebkitBackgroundClip: 'text',
+                    WebkitTextFillColor: 'transparent',
+                    backgroundClip: 'text',
+                  }}
+                >
+                  Journeys at RH Dental Care
+                </span>
+              </h2>
+              <p className="imp-subtitle">
+                Patients starting their custom Smilealign clear aligner kits with Dr. Hasan Mehedi
+                and Dr. Shimia across our Banani and Banasree centers.
+              </p>
+            </div>
+          </FadeIn>
+
+          <div
+            style={{
+              display: 'grid',
+              gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))',
+              gap: '1.75rem',
+            }}
+          >
+            {[
+              {
+                img: alignerPatient1,
+                title: 'Custom Aligner Handover · Dr. Hasan Mehedi',
+                alt: 'Happy patient receiving custom Smilealign clear aligner kit from Dr. Hasan Mehedi at RH Dental Care',
+              },
+              {
+                img: alignerPatient2,
+                title: 'Aligner Consultation & Kit · Dr. Shimia',
+                alt: 'Happy patient with Dr. Shimia holding Smilealign clear aligner kit at RH Dental Care reception',
+              },
+              {
+                img: alignerPatient3,
+                title: 'Digital Smilealign Start · RH Dental Care',
+                alt: 'Patient starting clear aligner orthodontic treatment with Dr. Hasan Mehedi at RH Dental Care',
+              },
+            ].map((item, idx) => (
+              <FadeIn key={item.title} delay={idx * 0.1}>
+                <div
+                  style={{
+                    background: '#ffffff',
+                    borderRadius: '20px',
+                    overflow: 'hidden',
+                    border: '1px solid #e2e8f0',
+                    boxShadow: '0 10px 30px rgba(15, 23, 42, 0.06)',
+                  }}
+                >
+                  <div
+                    style={{
+                      position: 'relative',
+                      width: '100%',
+                      aspectRatio: '4 / 5',
+                      background: '#f1f5f9',
+                    }}
+                  >
+                    <Image
+                      src={item.img}
+                      alt={item.alt}
+                      fill
+                      sizes="(max-width: 768px) 100vw, 33vw"
+                      style={{ objectFit: 'cover', objectPosition: 'top center' }}
+                    />
+                  </div>
+                  <div style={{ padding: '1.15rem 1.35rem' }}>
+                    <h3
+                      style={{
+                        fontSize: '1rem',
+                        fontWeight: 700,
+                        color: '#0f172a',
+                        margin: 0,
+                      }}
+                    >
+                      {item.title}
+                    </h3>
+                  </div>
+                </div>
+              </FadeIn>
+            ))}
+          </div>
         </div>
       </section>
 

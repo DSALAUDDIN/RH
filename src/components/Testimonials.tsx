@@ -36,7 +36,7 @@ export default function Testimonials() {
           <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap', margin: '1.5rem 0' }}>
             <a
               className="rh-review-badge"
-              href={BRANCHES.banani.mapLink}
+              href={BRANCHES.banani.reviewLink ?? BRANCHES.banani.mapLink}
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -53,7 +53,7 @@ export default function Testimonials() {
 
             <a
               className="rh-review-badge"
-              href={BRANCHES.banasree.mapLink}
+              href={BRANCHES.banasree.reviewLink ?? BRANCHES.banasree.mapLink}
               target="_blank"
               rel="noopener noreferrer"
             >
