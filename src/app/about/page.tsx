@@ -4,6 +4,7 @@ import { useRef, useEffect, useState } from 'react';
 import Link from 'next/link';
 import Image, { type StaticImageData } from 'next/image';
 import { motion, useInView, AnimatePresence, type Variants } from 'framer-motion';
+import CertifiedGallery from '@/components/CertifiedGallery';
 import {
   ArrowUpRight,
   Phone,
@@ -567,6 +568,9 @@ export default function AboutPage() {
           </FadeIn>
         </div>
       </section>
+
+      {/* Certified Training & Accreditation Gallery */}
+      <CertifiedGallery />
 
       {/* Dr. Shimia */}
       <section className="ab-section ab-section-mid">

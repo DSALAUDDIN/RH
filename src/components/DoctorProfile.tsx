@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { BRANCHES } from '@/lib/branches';
 import type { Clinician } from '@/lib/doctors';
 import BranchCTA from '@/components/branch/BranchCTA';
+import CertifiedGallery from '@/components/CertifiedGallery';
 import './DoctorProfile.css';
 
 function getProcedureHref(proc: string): string | null {
@@ -172,6 +173,8 @@ export default function DoctorProfile({ doctor: d }: { doctor: Clinician }) {
           </div>
         </div>
       </section>
+
+      {d.slug === 'dr-hasan' && <CertifiedGallery />}
     </article>
   );
 }

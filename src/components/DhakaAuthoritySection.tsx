@@ -113,7 +113,12 @@ export default function DhakaAuthoritySection() {
             </p>
             <div className="dhaka-auth-card-meta">
               <span>✓ Microscopic Endodontists</span>
-              <span>✓ Certified Implantologists</span>
+              <Link
+                href="/certifications"
+                style={{ color: 'inherit', textDecoration: 'underline', textUnderlineOffset: '3px' }}
+              >
+                ✓ View 11 Verified Certificates →
+              </Link>
             </div>
           </div>
         </div>
