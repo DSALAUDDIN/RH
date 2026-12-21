@@ -36,7 +36,6 @@ import {
 import './About.css';
 import heroBg from '../../assets/clinic-operatory-real.jpg';
 import heroprofile from '../../assets/dr-hasan-portrait-new.jpg';
-import clinicImg from '../../assets/clinic-operatory-real.jpg';
 import Testimonials from '@/components/Testimonials';
 
 /* Doctor Images for Marquee (synced from team page) */
@@ -930,12 +929,16 @@ export default function AboutPage() {
           transition={{ duration: 0.8, ease: 'easeOut' }}
           style={{ position: 'absolute', inset: 0 }}
         >
-          <Image
-            src={clinicImg}
-            alt="RH Dental Care clinic interior background"
-            fill
-            sizes="100vw"
-            style={{ objectFit: 'cover', objectPosition: 'center 60%' }}
+          <video
+            src="/assets/videos/hero.mp4"
+            poster="/assets/branches/banasree/reception.webp"
+            autoPlay
+            muted
+            loop
+            playsInline
+            preload="metadata"
+            style={{ width: '100%', height: '100%', objectFit: 'cover' }}
+            aria-label="RH Dental Care Banasree Flagship Hospital Tour Video"
           />
         </motion.div>
         <div
@@ -1219,6 +1222,8 @@ export default function AboutPage() {
                 src="/assets/videos/hero.mp4"
                 controls
                 autoPlay
+                muted
+                loop
                 playsInline
                 style={{ width: '100%', height: '100%', objectFit: 'cover' }}
                 aria-label="RH Dental Care Banasree Flagship Hospital Tour Video"
