@@ -460,7 +460,7 @@ export default function AboutPage() {
                     alt="Dr. B.M. Rafiqul Hasan Mehedi"
                     fill
                     sizes="(max-width:768px) 100vw, 50vw"
-                    style={{ objectFit: 'cover', objectPosition: 'top center' }}
+                    style={{ objectFit: 'cover', objectPosition: '74% 15%' }}
                   />
                   <div className="ab-doc-img-glow" />
                   <div className="ab-doc-info-card">
@@ -673,7 +673,7 @@ export default function AboutPage() {
                     alt="Dr. Shimia Binte Taher"
                     fill
                     sizes="(max-width:768px) 100vw, 50vw"
-                    style={{ objectFit: 'cover', objectPosition: 'top center' }}
+                    style={{ objectFit: 'cover', objectPosition: '74% 15%' }}
                   />
                   <div className="ab-doc-img-glow" />
                   <div className="ab-doc-info-card-alt">
