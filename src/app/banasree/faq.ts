@@ -22,7 +22,7 @@ export const banasreeFaq: FaqItem[] = [
   },
   {
     q: 'What are the Banasree opening hours?',
-    a: 'Banasree operates Saturday to Thursday from 3:00 PM to 10:00 PM, and Friday from 4:30 PM to 10:00 PM. Please call or message to confirm your appointment slot.',
+    a: 'Banasree operates Saturday to Wednesday and Friday from 3:30 PM to 10:00 PM (closed Thursday). Please call or message to confirm your appointment slot.',
   },
   {
     q: 'Where is RH Dental Care in Banasree?',

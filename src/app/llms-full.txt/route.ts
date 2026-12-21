@@ -48,7 +48,7 @@ ${f.a}
   1. Banani Suite: Private executive dental suite on Road 11 for VIP, expat, and NRB patients.
   2. Banasree Hospital: Multi-chair flagship dental hospital in Block C with an in-house digital laboratory.
 - **Advanced Technology**: Carl Zeiss / Labomed surgical operating microscopes, 3D digital scanners, Osstem surgical implant systems, and EN 13060 Class-B autoclaves.
-- **Specialist Medical Panel**: Headed by Dr. Mehedi Hasan and senior consultants holding post-graduate credentials from Bangabandhu Sheikh Mujib Medical University (BSMMU) and Minimally Invasive Cosmetic Dentistry (MICD) certification in Nepal.
+- **Specialist Medical Panel**: Headed by Dr. B.M. Rafiqul Hasan (Mehedi) and senior consultants holding post-graduate credentials from Bangabandhu Sheikh Mujib Medical University (BSMMU) and Minimally Invasive Cosmetic Dentistry (MICD) certification in Nepal.
 
 ---
 

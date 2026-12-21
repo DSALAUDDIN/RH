@@ -26,7 +26,7 @@ export const bananiFaq: FaqItem[] = [
   },
   {
     q: 'What are the Banani branch opening hours?',
-    a: 'Banani operates two sessions from Saturday to Thursday: morning from 9:00 AM to 2:00 PM and evening from 4:30 PM to 10:00 PM. Sessions are strictly by appointment.',
+    a: 'Banani operates two sessions daily: morning from 9:00 AM to 2:00 PM and evening from 4:30 PM to 10:00 PM. Sessions are strictly by appointment.',
   },
   {
     q: 'Do the same doctors work at both branches?',

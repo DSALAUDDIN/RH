@@ -108,8 +108,9 @@ export default function DhakaAuthoritySection() {
             <div className="dhaka-auth-card-tag">Specialist Faculty</div>
             <h3 className="dhaka-auth-card-title">BSMMU &amp; PGT Qualified Doctors</h3>
             <p className="dhaka-auth-card-desc">
-              Spearheaded by Dr. Mehedi Hasan and senior consultants holding postgraduate
-              credentials from BSMMU and MICD training in Nepal, ensuring hospital-level standards.
+              Spearheaded by Dr. B.M. Rafiqul Hasan (Mehedi) and senior consultants holding
+              postgraduate credentials from BSMMU and MICD training in Nepal, ensuring
+              hospital-level standards.
             </p>
             <div className="dhaka-auth-card-meta">
               <span>✓ Microscopic Endodontists</span>

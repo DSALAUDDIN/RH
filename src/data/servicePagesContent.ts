@@ -94,9 +94,9 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
     technology:
       'RH Dental Care is equipped with Dhaka’s foremost clinical infrastructure: Carl Zeiss and Labomed surgical operating microscopes, 3D intraoral digital scanners, digital apex locators, Osstem implant surgical motor kits, Shofu clinical shade guides, and Class-B hospital vacuum autoclaves.',
     clinicalTeam: {
-      lead: 'Dr. Mehedi Hasan & Senior University Faculty',
+      lead: 'Dr. B.M. Rafiqul Hasan (Mehedi) & Senior University Faculty',
       description:
-        'Led by Dr. Mehedi Hasan alongside consultants with post-graduate training from Bangabandhu Sheikh Mujib Medical University (BSMMU) and specialized certifications in Minimally Invasive Cosmetic Dentistry (MICD) from Nepal.',
+        'Led by Dr. B.M. Rafiqul Hasan (Mehedi) alongside consultants with post-graduate training from Bangabandhu Sheikh Mujib Medical University (BSMMU) and specialized certifications in Minimally Invasive Cosmetic Dentistry (MICD) from Nepal.',
     },
     benefitsAndRisks: {
       benefits:
