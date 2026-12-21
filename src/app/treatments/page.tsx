@@ -1406,6 +1406,38 @@ export default function TreatmentsPage() {
                 </div>
               </div>
             </motion.article>
+
+            {/* Case 6: Teeth Whitening (Clinical Case 2) */}
+            <motion.article
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.5, delay: 0.6 }}
+              className="tr-case-card"
+            >
+              <div className="tr-case-img-box" style={{ background: '#cbd5e1' }}>
+                <img
+                  src="/assets/cases/teeth-whitening-before-after.png"
+                  alt="Teeth Whitening Before and After Clinical Case - RH Dental Care"
+                  loading="lazy"
+                  style={{ objectFit: 'contain' }}
+                />
+                <span className="tr-case-branch">Banasree · Banani</span>
+              </div>
+              <div className="tr-case-body">
+                <span className="tr-case-tag">Aesthetic Brightening · Case 02</span>
+                <h3 className="tr-case-title">Teeth Whitening Transformation</h3>
+                <p className="tr-case-desc">
+                  In-office shade lightening lifting deep extrinsic staining to a brighter, uniform
+                  natural tooth shade in a single clinical session.
+                </p>
+                <div className="tr-case-badges">
+                  <span className="tr-case-badge-pill">Single-Visit</span>
+                  <span className="tr-case-badge-pill">Zero Sensitivity</span>
+                  <span className="tr-case-badge-pill">Verified Case</span>
+                </div>
+              </div>
+            </motion.article>
           </div>
         </section>
 
