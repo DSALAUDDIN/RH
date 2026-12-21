@@ -25,8 +25,9 @@ import BranchCTA from '@/components/branch/BranchCTA';
 import RelatedGuidesCluster from '@/components/seo/RelatedGuidesCluster';
 
 import heroImg from '@/assets/specialties/aesthetic_new.png';
-import digitalImg from '@/assets/specialties/zirconia_digital_workflow.png';
-import veneersFlyer from '@/assets/Service_Flyer/veneers_flyer.jpeg';
+import veneersBeforeAfterReal from '@/assets/specialties/veneers-before-after-real.jpg';
+import veneers3dBefore from '@/assets/specialties/veneers-3d-before.jpg';
+import veneers3dAfter from '@/assets/specialties/veneers-3d-after.jpg';
 
 function FadeIn({
   children,
@@ -286,20 +287,22 @@ export default function ZirconiaVeneersPage() {
               <div
                 className="imp-what-img"
                 style={{
-                  borderRadius: '2rem',
+                  borderRadius: '1.75rem',
                   overflow: 'hidden',
-                  boxShadow: '0 20px 40px rgba(0,0,0,0.08)',
-                  border: '1px solid rgba(0,0,0,0.05)',
+                  boxShadow: '0 20px 45px rgba(0,0,0,0.18)',
+                  border: '1px solid rgba(15,23,42,0.12)',
                   position: 'relative',
                   width: '100%',
-                  aspectRatio: '3/4',
+                  aspectRatio: '16/9',
+                  background: '#000000',
                 }}
               >
                 <Image
-                  src={veneersFlyer}
-                  alt="Zirconia Veneers Smile Transformation"
+                  src={veneersBeforeAfterReal}
+                  alt="Zirconia Veneers Before and After Smile Transformation at RH Dental Care"
                   fill
-                  style={{ objectFit: 'cover' }}
+                  sizes="(max-width: 1024px) 100vw, 50vw"
+                  style={{ objectFit: 'contain' }}
                 />
               </div>
             </FadeIn>
@@ -624,21 +627,86 @@ export default function ZirconiaVeneersPage() {
             <FadeIn delay={0.2}>
               <div style={{ position: 'sticky', top: '100px' }}>
                 <div
-                  className="imp-what-img"
                   style={{
-                    height: '360px',
-                    borderRadius: '2rem',
-                    overflow: 'hidden',
-                    marginBottom: '2.5rem',
+                    display: 'grid',
+                    gridTemplateColumns: 'repeat(2, minmax(0, 1fr))',
+                    gap: '1rem',
+                    marginBottom: '2.25rem',
                   }}
                 >
-                  <Image
-                    src={digitalImg}
-                    alt="Digital Workflow at RH Dental Care"
-                    fill
-                    sizes="50vw"
-                    style={{ objectFit: 'cover' }}
-                  />
+                  <div
+                    style={{
+                      background: '#0b1426',
+                      borderRadius: '1.25rem',
+                      overflow: 'hidden',
+                      border: '1px solid rgba(15, 23, 42, 0.14)',
+                      boxShadow: '0 12px 30px rgba(15, 23, 42, 0.12)',
+                    }}
+                  >
+                    <div style={{ position: 'relative', width: '100%', aspectRatio: '4 / 3' }}>
+                      <Image
+                        src={veneers3dBefore}
+                        alt="3D Digital Intraoral Scan Before Zirconia Veneers at RH Dental Care"
+                        fill
+                        sizes="(max-width: 1024px) 50vw, 25vw"
+                        style={{ objectFit: 'cover' }}
+                      />
+                      <span
+                        style={{
+                          position: 'absolute',
+                          top: '10px',
+                          left: '10px',
+                          background: 'rgba(2, 6, 23, 0.85)',
+                          color: '#f8fafc',
+                          fontSize: '0.7rem',
+                          fontWeight: 700,
+                          padding: '4px 10px',
+                          borderRadius: '9999px',
+                          letterSpacing: '0.04em',
+                          textTransform: 'uppercase',
+                        }}
+                      >
+                        Before · 3D Scan
+                      </span>
+                    </div>
+                  </div>
+
+                  <div
+                    style={{
+                      background: '#0b1426',
+                      borderRadius: '1.25rem',
+                      overflow: 'hidden',
+                      border: '1px solid rgba(16, 185, 129, 0.35)',
+                      boxShadow: '0 12px 30px rgba(15, 23, 42, 0.12)',
+                    }}
+                  >
+                    <div style={{ position: 'relative', width: '100%', aspectRatio: '4 / 3' }}>
+                      <Image
+                        src={veneers3dAfter}
+                        alt="3D Digital Smile Design After Zirconia Veneers at RH Dental Care"
+                        fill
+                        sizes="(max-width: 1024px) 50vw, 25vw"
+                        style={{ objectFit: 'cover' }}
+                      />
+                      <span
+                        style={{
+                          position: 'absolute',
+                          top: '10px',
+                          left: '10px',
+                          background: '#059669',
+                          color: '#ffffff',
+                          fontSize: '0.7rem',
+                          fontWeight: 700,
+                          padding: '4px 10px',
+                          borderRadius: '9999px',
+                          letterSpacing: '0.04em',
+                          textTransform: 'uppercase',
+                        }}
+                      >
+                        After · 3D Design
+                      </span>
+                    </div>
+                  </div>
                 </div>
 
                 <h4

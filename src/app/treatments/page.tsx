@@ -1438,6 +1438,38 @@ export default function TreatmentsPage() {
                 </div>
               </div>
             </motion.article>
+
+            {/* Case 7: Zirconia Veneers Transformation */}
+            <motion.article
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.5, delay: 0.7 }}
+              className="tr-case-card"
+            >
+              <div className="tr-case-img-box" style={{ background: '#000000' }}>
+                <img
+                  src="/assets/cases/veneers-before-after-wide.jpg"
+                  alt="Zirconia Veneers Before and After Transformation - RH Dental Care"
+                  loading="lazy"
+                  style={{ objectFit: 'contain' }}
+                />
+                <span className="tr-case-branch">Banasree · Banani</span>
+              </div>
+              <div className="tr-case-body">
+                <span className="tr-case-tag">Zirconia Veneers</span>
+                <h3 className="tr-case-title">Zirconia Veneers Smile Restoration</h3>
+                <p className="tr-case-desc">
+                  Minimally invasive custom zirconia veneers restoring broken anterior edges,
+                  natural contour, and lifelike enamel translucency.
+                </p>
+                <div className="tr-case-badges">
+                  <span className="tr-case-badge-pill">Minimal Prep</span>
+                  <span className="tr-case-badge-pill">CAD/CAM Milled</span>
+                  <span className="tr-case-badge-pill">Natural Shade</span>
+                </div>
+              </div>
+            </motion.article>
           </div>
         </section>
 
