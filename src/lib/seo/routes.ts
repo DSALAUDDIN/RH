@@ -18,7 +18,7 @@ export interface RouteEntry {
 }
 
 /** Fallback lastModified for routes without their own date. Bump on content releases. */
-export const CONTENT_UPDATED = '2026-09-19';
+export const CONTENT_UPDATED = '2026-12-21';
 
 export const ROUTES: RouteEntry[] = [
   { path: '/', label: 'Home', priority: 1.0, changeFrequency: 'weekly' },
@@ -137,6 +137,12 @@ export const ROUTES: RouteEntry[] = [
   { path: '/specialties', label: 'Specialties', priority: 0.8, changeFrequency: 'monthly' },
   { path: '/team', label: 'Clinical team', priority: 0.85, changeFrequency: 'monthly' },
   { path: '/about', label: 'About', priority: 0.85, changeFrequency: 'monthly' },
+  {
+    path: '/certifications',
+    label: 'Certifications and credentials',
+    priority: 0.8,
+    changeFrequency: 'monthly',
+  },
   { path: '/contact', label: 'Contact and booking', priority: 0.85, changeFrequency: 'monthly' },
   { path: '/faq', label: 'Patient dental FAQ bank', priority: 0.9, changeFrequency: 'weekly' },
   {
