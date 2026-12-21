@@ -229,10 +229,10 @@ export default function BeforeAfter() {
               border: '1px solid #e2e8f0',
             }}
           >
-            <div style={{ position: 'relative', width: '100%', height: '380px', background: '#0f172a' }}>
+            <div style={{ position: 'relative', width: '100%', height: '380px', background: '#ffffff' }}>
               <Image
-                src="/assets/cases/teeth-whitening-before-after.png"
-                alt="Professional Teeth Whitening Before and After at RH Dental Care"
+                src="/assets/cases/tooth-whitening-real.png"
+                alt="Professional Tooth Whitening Before and After at RH Dental Care"
                 fill
                 style={{ objectFit: 'contain' }}
               />
@@ -241,12 +241,12 @@ export default function BeforeAfter() {
                   position: 'absolute',
                   top: '16px',
                   right: '16px',
-                  background: 'rgba(255,255,255,0.92)',
+                  background: 'rgba(15, 23, 42, 0.9)',
                   padding: '6px 14px',
                   borderRadius: '50px',
                   fontSize: '0.75rem',
                   fontWeight: 800,
-                  color: '#0f172a',
+                  color: '#ffffff',
                   backdropFilter: 'blur(4px)',
                 }}
               >
@@ -262,7 +262,7 @@ export default function BeforeAfter() {
                   marginBottom: '0.5rem',
                 }}
               >
-                Professional Teeth Whitening
+                Professional Tooth Whitening
               </h3>
               <p
                 style={{
@@ -288,6 +288,83 @@ export default function BeforeAfter() {
                 }}
               >
                 Explore Cosmetic Care <ArrowRight size={16} />
+              </Link>
+            </div>
+          </motion.div>
+
+          {/* Case 4: Complete Smile Makeover */}
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ delay: 0.25 }}
+            style={{
+              background: '#fff',
+              borderRadius: '24px',
+              overflow: 'hidden',
+              boxShadow: '0 10px 30px rgba(0,0,0,0.05)',
+              border: '1px solid #e2e8f0',
+            }}
+          >
+            <div style={{ position: 'relative', width: '100%', height: '380px', background: '#000000' }}>
+              <Image
+                src="/assets/cases/smile-makeover-real.png"
+                alt="Complete Smile Makeover Before and After at RH Dental Care"
+                fill
+                style={{ objectFit: 'contain' }}
+              />
+              <div
+                style={{
+                  position: 'absolute',
+                  top: '16px',
+                  right: '16px',
+                  background: 'rgba(255,255,255,0.92)',
+                  padding: '6px 14px',
+                  borderRadius: '50px',
+                  fontSize: '0.75rem',
+                  fontWeight: 800,
+                  color: '#0f172a',
+                  backdropFilter: 'blur(4px)',
+                }}
+              >
+                Smile Makeover
+              </div>
+            </div>
+            <div style={{ padding: '2rem' }}>
+              <h3
+                style={{
+                  fontSize: '1.25rem',
+                  fontWeight: 800,
+                  color: '#0f172a',
+                  marginBottom: '0.5rem',
+                }}
+              >
+                Anterior Smile Makeover
+              </h3>
+              <p
+                style={{
+                  color: '#64748b',
+                  fontSize: '0.95rem',
+                  lineHeight: 1.6,
+                  marginBottom: '1.5rem',
+                }}
+              >
+                Full aesthetic reconstruction of fractured and discolored front teeth, restoring
+                natural tooth form, symmetry, and smile confidence.
+              </p>
+              <Link
+                href="/zirconia-crown"
+                style={{
+                  color: '#0284c7',
+                  fontWeight: 700,
+                  display: 'inline-flex',
+                  alignItems: 'center',
+                  gap: '6px',
+                  fontSize: '0.95rem',
+                  textDecoration: 'none',
+                }}
+              >
+                Explore Smile Design <ArrowRight size={16} />
               </Link>
             </div>
           </motion.div>

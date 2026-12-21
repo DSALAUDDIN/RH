@@ -19,7 +19,7 @@ const b = BRANCHES.banani;
 export const metadata: Metadata = pageMeta({
   title: 'RH Dental Care · Dental Clinic in Banani, Dhaka | আরএইচ ডেন্টাল কেয়ার বনানী',
   description:
-    'আরএইচ ডেন্টাল কেয়ার বনানী: Private appointment-only dental suite on Road 11, Banani, Dhaka. 3D CBCT on site, executive consultation room, implants & cosmetic dentistry.',
+    'আরএইচ ডেন্টাল কেয়ার বনানী: Private appointment-only dental suite on Road 11, Banani, Dhaka. 3D imaging on site, executive consultation room, implants & cosmetic dentistry.',
   path: '/banani',
   image: b.ogImage,
   imageAlt: b.photos[0]?.alt,
@@ -177,7 +177,7 @@ export default function BananiPage() {
             Residents visiting from <strong>Gulshan</strong> (including <strong>Gulshan 1</strong>{' '}
             and <strong>Gulshan 2</strong>), <strong>Baridhara</strong>, <strong>Mohakhali</strong>,
             and <strong>DOHS</strong> choose RH Dental Care when searching for the{' '}
-            <strong>best dental chamber in Banani Dhaka</strong>. With on-site 3D CBCT scanning,
+            <strong>best dental chamber in Banani Dhaka</strong>. With on-site 3D digital imaging,
             microscopic root canal therapy, and Dr. Hasan&rsquo;s consultation, each appointment is
             private, calm, and tailored to your schedule.
           </p>

@@ -17,8 +17,8 @@ export const bananiFaq: FaqItem[] = [
     a: `Yes. Banani is appointment-focused to ensure zero waiting time and dedicated one-on-one attention. Call ${BRANCHES.banani.phoneDisplay} or send a WhatsApp message to confirm a slot. If you need same-day emergency assessment, Banasree can accommodate you where clinical capacity allows.`,
   },
   {
-    q: 'Is there 3D CBCT imaging at the Banani branch?',
-    a: 'Yes, 3D CBCT is available on site at Banani, allowing high-resolution volumetric scans to be taken and interpreted during the same visit without referral delays. CBCT imaging is essential for precision implant planning, impacted wisdom tooth surgery, and complex root canal anatomy.',
+    q: 'Is there 3D imaging at the Banani branch?',
+    a: 'Yes, 3D digital imaging is available on site at Banani, allowing high-resolution scans to be taken and interpreted during the same visit without referral delays for precision implant planning, impacted wisdom tooth surgery, and complex root canal anatomy.',
   },
   {
     q: 'Where is RH Dental Care in Banani?',

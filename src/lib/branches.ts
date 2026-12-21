@@ -126,7 +126,7 @@ export const BRANCHES: Record<BranchId, Branch> = {
 
     facilities: [
       'One appointment at a time — no shared chair time',
-      '3D CBCT imaging on site',
+      '3D imaging on site',
       'Consultation room separate from the treatment room',
     ],
     services: [
@@ -134,13 +134,13 @@ export const BRANCHES: Record<BranchId, Branch> = {
       'Root Canal Treatment',
       'Cosmetic Dentistry',
       'Oral Surgery',
-      'CBCT Imaging',
+      '3D Imaging',
     ],
 
     paymentAccepted: 'Cash, Card, bKash',
 
     schemaDescription:
-      'Appointment-only private dental suite in Banani, Dhaka. 3D CBCT imaging on site and a consultation room separate from the treatment room. Same clinicians, materials and sterilisation protocol as RH Dental Care Banasree.',
+      'Appointment-only private dental suite in Banani, Dhaka. 3D imaging on site and a consultation room separate from the treatment room. Same clinicians, materials and sterilisation protocol as RH Dental Care Banasree.',
     heroImage: '/assets/branches/banani/reception.webp',
     cardImage: '/assets/branches/banani/reception.webp',
     ogImage: '/assets/branches/banani/reception.webp',

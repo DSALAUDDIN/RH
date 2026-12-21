@@ -106,7 +106,7 @@ export default function BananiLuxuryShowcase() {
 
           <p className="cinema-lead">
             Dhaka’s premier appointment-only dental destination. Experience discrete 1-on-1 consultations
-            with Dr. Hasan Mehedi (BMDC 5169), on-site 3D CBCT diagnostics, and zero waiting time.
+            with Dr. Hasan Mehedi (BMDC 5169), on-site 3D imaging diagnostics, and zero waiting time.
           </p>
         </div>
 
@@ -191,9 +191,9 @@ export default function BananiLuxuryShowcase() {
               <span className="theater-kicker gold">
                 Private Practice · {BRANCHES.banani.streetAddress}
               </span>
-              <h3 className="theater-location-title">Executive Operatory &amp; 3D CBCT Suite</h3>
+              <h3 className="theater-location-title">Executive Operatory &amp; 3D Imaging Suite</h3>
               <p className="theater-location-sub">
-                In-house 3D CBCT tomography, computer-guided implants, reserved basement parking, and strict 1-patient-at-a-time scheduling.
+                In-house 3D digital imaging, computer-guided implants, reserved basement parking, and strict 1-patient-at-a-time scheduling.
               </p>
             </div>
 
@@ -227,7 +227,7 @@ export default function BananiLuxuryShowcase() {
         <div className="cinema-features-strip">
           <div className="feature-pill-item">
             <Scan size={15} className="feature-pill-icon gold" />
-            <span>In-House 3D CBCT Diagnostics</span>
+            <span>In-House 3D Imaging Diagnostics</span>
           </div>
           <div className="feature-pill-item">
             <Car size={15} className="feature-pill-icon gold" />

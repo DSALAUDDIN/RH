@@ -34,9 +34,9 @@ import {
   Play,
 } from 'lucide-react';
 import './About.css';
-import heroBg from '../../assets/about_hero_dark.png';
-import heroprofile from '../../assets/Hero/heroprofile.png';
-import clinicImg from '../../assets/about_clinic.png';
+import heroBg from '../../assets/clinic-operatory-real.jpg';
+import heroprofile from '../../assets/dr-hasan-portrait-new.jpg';
+import clinicImg from '../../assets/clinic-operatory-real.jpg';
 import Testimonials from '@/components/Testimonials';
 
 /* Doctor Images for Marquee (synced from team page) */
@@ -53,7 +53,7 @@ import imgPanna from '../../assets/Doctor_List/Panna.jpeg';
 import imgBarsha from '../../assets/Doctor_List/Barsha.jpeg';
 import imgFariha from '../../assets/Doctor_List/Fariha.jpeg';
 import imgAsma from '../../assets/Doctor_List/Asma.png';
-import imgShimiaPortrait from '../../assets/doctors/shimia.jpeg';
+import imgShimiaPortrait from '../../assets/dr-shimia-portrait-new.jpg';
 import BranchCTA from '@/components/branch/BranchCTA';
 
 /* Counter */
@@ -1214,16 +1214,15 @@ export default function AboutPage() {
               }}
               onClick={(e) => e.stopPropagation()}
             >
-              {/* Clinic tour video */}
-              <iframe
-                width="100%"
-                height="100%"
-                src="https://www.youtube.com/embed/ScMzIvxBSi4?autoplay=1&mute=1"
-                title="RH Dental Clinic Tour Video"
-                frameBorder="0"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                allowFullScreen
-              ></iframe>
+              {/* Banasree Flagship Hospital tour video */}
+              <video
+                src="/assets/videos/hero.mp4"
+                controls
+                autoPlay
+                playsInline
+                style={{ width: '100%', height: '100%', objectFit: 'cover' }}
+                aria-label="RH Dental Care Banasree Flagship Hospital Tour Video"
+              />
             </motion.div>
           </motion.div>
         )}

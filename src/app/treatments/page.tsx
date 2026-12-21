@@ -1320,10 +1320,10 @@ export default function TreatmentsPage() {
               transition={{ duration: 0.5, delay: 0.3 }}
               className="tr-case-card"
             >
-              <div className="tr-case-img-box" style={{ background: '#cbd5e1' }}>
+              <div className="tr-case-img-box" style={{ background: '#ffffff' }}>
                 <img
-                  src="/assets/cases/teeth-whitening-before-after.png"
-                  alt="Professional Teeth Whitening Before and After - RH Dental Care"
+                  src="/assets/cases/tooth-whitening-real.png"
+                  alt="Professional Tooth Whitening Before and After - RH Dental Care"
                   loading="lazy"
                   style={{ objectFit: 'contain' }}
                 />
@@ -1371,6 +1371,38 @@ export default function TreatmentsPage() {
                   <span className="tr-case-badge-pill">Restored Function</span>
                   <span className="tr-case-badge-pill">Natural Appearance</span>
                   <span className="tr-case-badge-pill">Confident Smile</span>
+                </div>
+              </div>
+            </motion.article>
+
+            {/* Case 5: Anterior Smile Makeover */}
+            <motion.article
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.5, delay: 0.5 }}
+              className="tr-case-card"
+            >
+              <div className="tr-case-img-box" style={{ background: '#000000' }}>
+                <img
+                  src="/assets/cases/smile-makeover-real.png"
+                  alt="Anterior Smile Makeover Before and After - RH Dental Care"
+                  loading="lazy"
+                  style={{ objectFit: 'contain' }}
+                />
+                <span className="tr-case-branch">Banasree · Banani</span>
+              </div>
+              <div className="tr-case-body">
+                <span className="tr-case-tag">Smile Makeover</span>
+                <h3 className="tr-case-title">Anterior Smile Makeover</h3>
+                <p className="tr-case-desc">
+                  Complete aesthetic restoration of fractured and discolored front teeth, delivering
+                  natural translucency, balanced symmetry, and lasting function.
+                </p>
+                <div className="tr-case-badges">
+                  <span className="tr-case-badge-pill">Natural Symmetry</span>
+                  <span className="tr-case-badge-pill">Aesthetic Finish</span>
+                  <span className="tr-case-badge-pill">Durable Bite</span>
                 </div>
               </div>
             </motion.article>
