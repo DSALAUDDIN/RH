@@ -37,7 +37,7 @@ import BranchCTA from '@/components/branch/BranchCTA';
 
 import heroImg from '@/assets/rootcanal/root-cover.jpeg';
 import contentImg from '@/assets/rootcanal/microscope.png';
-import otImg from '@/assets/rootcanal/root-ot.jpeg';
+import otImg from '@/assets/clinic-operatory-real.jpg';
 import newImg from '@/assets/rootcanal/img.png';
 import flyerImg from '@/assets/specialties/root-canal-flyer.jpg';
 import JsonLd from '@/components/seo/JsonLd';
