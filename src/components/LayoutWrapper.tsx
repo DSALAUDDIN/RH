@@ -4,6 +4,7 @@ import { usePathname } from 'next/navigation';
 import Navbar from './Navbar';
 import Footer from './Footer';
 import FloatingWhatsApp from './FloatingWhatsApp';
+import MobileStickyBar from './MobileStickyBar';
 
 export default function LayoutWrapper({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
@@ -17,6 +18,7 @@ export default function LayoutWrapper({ children }: { children: React.ReactNode 
         {children}
       </main>
       {!isStandalone && <FloatingWhatsApp />}
+      {!isStandalone && <MobileStickyBar />}
       {!isStandalone && <Footer />}
     </>
   );

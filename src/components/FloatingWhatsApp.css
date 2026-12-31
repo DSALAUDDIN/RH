@@ -8,6 +8,12 @@
   gap: 1rem;
 }
 
+@media (max-width: 768px) {
+  .wa-floating-container {
+    display: none;
+  }
+}
+
 .floating-whatsapp {
   position: relative;
   display: grid;
