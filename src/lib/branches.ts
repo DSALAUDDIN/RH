@@ -100,18 +100,18 @@ export const BRANCHES: Record<BranchId, Branch> = {
 
     hours: [
       {
-        days: ['Saturday', 'Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
-        opens: '09:00',
+        days: ['Saturday', 'Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Friday'],
+        opens: '09:30',
         closes: '14:00',
       },
       {
-        days: ['Saturday', 'Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
+        days: ['Saturday', 'Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Friday'],
         opens: '16:30',
         closes: '22:00',
       },
     ],
     hoursVerified: true,
-    hoursDisplay: 'Morning 9:00 am – 2:00 pm · Evening 4:30 pm – 10:00 pm, by appointment',
+    hoursDisplay: 'Morning 9:30 am – 2:00 pm · Evening 4:30 pm – 10:00 pm · Thursday closed, by appointment',
 
     mapEmbed:
       'https://maps.google.com/maps?q=RH%20Dental%20Care%2C%20Level%207%2C%20B%26B%20Empire%2C%20Plot%20116%2C%20Road%2011%2C%20Banani%2C%20Dhaka&t=&z=16&ie=UTF8&iwloc=&output=embed',
@@ -126,7 +126,7 @@ export const BRANCHES: Record<BranchId, Branch> = {
 
     facilities: [
       'One appointment at a time — no shared chair time',
-      '3D imaging on site',
+      '3D intraoral scanning (CBCT arranged via diagnostic partner when required)',
       'Consultation room separate from the treatment room',
     ],
     services: [
@@ -140,7 +140,7 @@ export const BRANCHES: Record<BranchId, Branch> = {
     paymentAccepted: 'Cash, Card, bKash',
 
     schemaDescription:
-      'Appointment-only private dental suite in Banani, Dhaka. 3D imaging on site and a consultation room separate from the treatment room. Same clinicians, materials and sterilisation protocol as RH Dental Care Banasree.',
+      'Appointment-only private dental suite in Banani, Dhaka. 3D intraoral scanning on site (partner CBCT when clinically required) and a consultation room separate from the treatment room. Same clinicians, materials and sterilisation protocol as RH Dental Care Banasree.',
     heroImage: '/assets/branches/banani/reception.webp',
     cardImage: '/assets/branches/banani/reception.webp',
     ogImage: '/assets/branches/banani/reception.webp',

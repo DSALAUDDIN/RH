@@ -48,7 +48,7 @@ export const DOCTORS: Record<string, Clinician> = {
     slug: 'dr-hasan',
     name: 'Dr. B. M. Rafiqul Hasan (Mehedi)',
     fullName: 'Dr. B. M. Rafiqul Hasan (Mehedi)',
-    postings: [{ branch: 'banani', hours: '9:00 am – 2:00 pm' }, { branch: 'banasree' }],
+    postings: [{ branch: 'banani', hours: '9:30 am – 2:00 pm' }, { branch: 'banasree' }],
     bmdc: '5169',
     role: 'Founder & CEO · Chief Consultant, Oral & Dental Surgery',
     qualifications: [
@@ -278,7 +278,7 @@ export const ROSTER: Clinician[] = [
     qualifications: [],
     bmdc: null,
     postings: [
-      { branch: 'banani', days: 'Saturday, Monday, Wednesday', hours: '9:00 am – 2:00 pm' },
+      { branch: 'banani', days: 'Saturday, Monday, Wednesday', hours: '9:30 am – 2:00 pm' },
     ],
   }),
   rosterEntry({

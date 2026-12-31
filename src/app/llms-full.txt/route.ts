@@ -88,7 +88,7 @@ ${drHasan.qualifications.map((q) => `  - ${q}`).join('\n')}
 ${drHasan.training.map((t) => `  - ${t}`).join('\n')}
 - **Appointments**: ${drHasan.appointments.join(', ')}
 - **Clinical Focus**: 3D CBCT-guided dental implantology, bone augmentation (sinus lifts & ridge preservation), full-mouth rehabilitation, complex surgical extractions, aesthetic Zirconia restorations.
-- **Locations**: Sits at Banani (morning session 9:00 am – 2:00 pm) and Banasree (evening flagship sessions).
+- **Locations**: Sits at Banani (morning session 9:30 am – 2:00 pm; Thursday closed) and Banasree (evening flagship sessions 3:30 pm – 10:00 pm; Thursday closed).
 
 ### Dr. Shimia Binte Taher
 - **Title**: Consultant Dental Surgeon & Endodontist

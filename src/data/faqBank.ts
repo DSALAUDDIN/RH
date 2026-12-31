@@ -35,7 +35,7 @@ export const FAQ_CATEGORIES: FaqCategory[] = [
       },
       {
         q: 'What time is the clinic open?',
-        a: 'The Banasree branch sees patients from 3:30 PM to 10:00 PM (Saturday–Wednesday & Friday; closed Thursday). The Banani branch schedules morning (9:00 AM – 2:00 PM) and evening (4:30 PM – 10:00 PM) sessions by appointment. Please call your preferred branch to confirm your dentist’s availability.',
+        a: 'The Banasree branch sees patients from 3:30 PM to 10:00 PM (Saturday–Wednesday & Friday; closed Thursday). The Banani branch schedules morning (9:30 AM – 2:00 PM) and evening (4:30 PM – 10:00 PM) sessions by appointment (closed Thursday). Please call your preferred branch to confirm your dentist’s availability.',
       },
       {
         q: 'Can I choose which dentist I see?',
