@@ -498,11 +498,11 @@ export default function AboutPage() {
                   He has undergone advanced international training in Dental Implantology from{' '}
                   <strong style={{ color: '#f6d289' }}>China, Korea, and India</strong>, and
                   completed specialised training in Minimally Invasive Cosmetic Dentistry (MICD) in
-                  Nepal. Since 2015, he also serves as{' '}
+                  Nepal. He has over a decade of academic teaching experience at{' '}
                   <strong style={{ color: '#f6d289' }}>
-                    Senior Lecturer at MH Samorita Medical College &amp; Hospital
+                    MH Samorita Medical College &amp; Hospital (Dental Unit, 2014–2026)
                   </strong>
-                  .
+                  , and currently serves as Consultant at Lab Aid Dental Clinic, Gulshan Branch.
                 </p>
 
                 <div className="ab-doc-values">

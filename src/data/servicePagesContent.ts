@@ -183,7 +183,7 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
     clinicalTeam: {
       lead: 'Dr. B.M. Rafiqul Hasan Mehedi & Dr. Shimia Binte Taher',
       description:
-        'Dr. B.M. Rafiqul Hasan Mehedi holds BDS and MPH qualifications, postgraduate training in Oral & Maxillofacial Surgery and Prosthodontics, and additional training in implantology, digital implantology, sinus grafting, orthodontics, and laser dentistry. Dr. Shimia Binte Taher serves as Chief Consultant (Oral & Dental Surgery), with BDS and postgraduate dental training. Clinical responsibilities are allocated according to the required procedure, qualifications, and case needs. Approximately 16 doctors collectively provide patient care across the two branches.',
+        'Dr. B.M. Rafiqul Hasan Mehedi holds BDS and MPH qualifications, postgraduate training in Oral & Maxillofacial Surgery and Prosthodontics, and additional training in implantology, digital implantology, sinus grafting, orthodontics, and laser dentistry. Dr. Shimia Binte Taher is a Senior Dental Surgeon and Clinical Team Lead (Banani), with BDS and postgraduate training in Oral & Dental Surgery. Our multidisciplinary team of dental professionals provides comprehensive oral and dental care across both branches.',
     },
     benefitsAndRisks: {
       benefits:
