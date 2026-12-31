@@ -36,7 +36,7 @@ import BranchCTA from '@/components/branch/BranchCTA';
 
 import heroImg from '@/assets/implants/implant-hero.jpg';
 import typesImg from '@/assets/implants/implant_types.png';
-import beforeAfterImg from '@/assets/implants/implant_before_after.png';
+import beforeAfterImg from '@/assets/implants/implant-before-after-real.png';
 import labImg from '@/assets/implants/clinic-action.jpg';
 import JsonLd from '@/components/seo/JsonLd';
 import { faqSchema, publishedFaq } from '@/lib/seo/schema';
@@ -754,12 +754,21 @@ export default function ImplantsPage() {
         <div className="container">
           <div className="imp-gallery-grid">
             <FadeIn>
-              <div className="imp-gallery-img">
+              <div
+                className="imp-gallery-img"
+                style={{
+                  aspectRatio: '2 / 3',
+                  maxWidth: 460,
+                  margin: '0 auto',
+                  background: '#ffffff',
+                }}
+              >
                 <Image
                   src={beforeAfterImg}
-                  alt="Implant smile transformations"
+                  alt="Dental Implant and Orthodontic Smile Makeover Before and After at RH Dental Care"
                   fill
-                  sizes="(max-width:1024px) 100vw, 50vw"
+                  sizes="(max-width:1024px) 100vw, 460px"
+                  style={{ objectFit: 'contain' }}
                 />
               </div>
             </FadeIn>

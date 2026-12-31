@@ -66,13 +66,13 @@ const specialtiesData: Record<string, SpecialtyDetail> = {
       },
       {
         img: imagingBanner,
-        title: 'Low-Dose 3D CBCT Scanner',
-        caption: 'On-site cone beam CT scanning for 3D volumetric diagnosis at RH Dental Care.',
+        title: '3D CBCT (Partner Diagnostic Imaging)',
+        caption: 'CBCT imaging, when clinically required, is arranged through a nearby diagnostic partner. In-house CBCT imaging is not currently available.',
       },
     ],
     flyerFileName: 'RH-Dental-3D-Imaging.png',
     description:
-      'Our state-of-the-art 3D imaging technology provides unparalleled diagnostic accuracy. With cone beam CT scanning, we can visualize your entire oral structure in stunning detail, enabling precise treatment planning and exceptional outcomes.',
+      'RH Dental Care uses 3D intraoral digital scanning on site for high-precision prosthetic and aligner workflows. When 3D cone beam CT (CBCT) imaging is clinically required for implant or surgical planning, it is arranged through a nearby diagnostic partner.',
     benefits: [
       'Significantly lower dose than conventional medical CT',
       'Complete 360° view of teeth, jaw, and sinuses',

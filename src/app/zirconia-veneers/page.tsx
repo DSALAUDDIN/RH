@@ -28,6 +28,9 @@ import heroImg from '@/assets/specialties/aesthetic_new.png';
 import veneersBeforeAfterReal from '@/assets/specialties/veneers-before-after-real.jpg';
 import veneers3dBefore from '@/assets/specialties/veneers-3d-before.jpg';
 import veneers3dAfter from '@/assets/specialties/veneers-3d-after.jpg';
+import typesOfCrownsImg from '@/assets/specialties/types-of-dental-crowns.jpg';
+import compositeSyringesImg from '@/assets/specialties/composite-veneers-syringes.jpg';
+import brilliantEverglowImg from '@/assets/specialties/brilliant-everglow-composite.jpg';
 
 function FadeIn({
   children,
@@ -173,7 +176,7 @@ export default function ZirconiaVeneersPage() {
               }}
             >
               Home <ChevronRight size={12} />{' '}
-              <span style={{ color: 'rgba(255,255,255,0.8)' }}>Zirconia Veneers</span>
+              <span style={{ color: 'rgba(255,255,255,0.8)' }}>Zirconia &amp; Composite Veneers</span>
             </Link>
           </motion.div>
 
@@ -192,7 +195,7 @@ export default function ZirconiaVeneersPage() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 1, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
           >
-            Dental Veneers in Dhaka · <span>Zirconia &amp; Ceramic</span>
+            Zirconia &amp; Composite <span>Veneers in Dhaka</span>
           </motion.h1>
 
           <motion.p
@@ -729,6 +732,139 @@ export default function ZirconiaVeneersPage() {
                 </div>
               </div>
             </FadeIn>
+          </div>
+        </div>
+      </section>
+
+      {/* Treatment Materials & Clinical Systems */}
+      <section className="imp-section" style={{ background: '#f8fafc' }}>
+        <div className="container">
+          <FadeIn>
+            <div className="imp-section-header">
+              <span
+                className="imp-label"
+                style={{
+                  background: 'rgba(0,115,230,0.08)',
+                  borderColor: 'rgba(0,115,230,0.2)',
+                  color: '#0073e6',
+                }}
+              >
+                <Sparkles size={14} /> Treatment Materials
+              </span>
+              <h2 className="imp-title">
+                Zirconia &amp; Composite{' '}
+                <span className="imp-accent">Veneer Systems</span>
+              </h2>
+              <p className="imp-subtitle">
+                From layered zirconia and IPS e.max ceramics to Swiss submicron hybrid composites,
+                we select the ideal restorative system for your smile goals.
+              </p>
+            </div>
+          </FadeIn>
+
+          <div
+            style={{
+              display: 'grid',
+              gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))',
+              gap: '1.75rem',
+            }}
+          >
+            {[
+              {
+                img: typesOfCrownsImg,
+                alt: 'Types of Dental Crowns and Veneer Ceramics: IPS e.max, Layered Zirconia, Monolithic Zirconia, and PFM',
+                tag: 'Ceramic & Zirconia Options',
+                title: 'IPS e.max, Layered & Monolithic Zirconia',
+                desc: 'Precision-milled ceramic and zirconia restorations tailored for anterior translucency and posterior strength.',
+                bg: '#000000',
+                fit: 'contain' as const,
+              },
+              {
+                img: compositeSyringesImg,
+                alt: 'Complete range of aesthetic composite veneer and bonding syringes at RH Dental Care',
+                tag: 'Multi-Shade Composite',
+                title: 'Direct Composite & Bonding Array',
+                desc: 'Multi-layered enamel, dentin, and opaquing shades for natural polychromatic direct composite veneers.',
+                bg: '#000000',
+                fit: 'cover' as const,
+              },
+              {
+                img: brilliantEverglowImg,
+                alt: 'COLTENE BRILLIANT EverGlow Universal Submicron Hybrid Composite and One Coat 7 Universal bonding',
+                tag: 'Swiss Aesthetic System',
+                title: 'BRILLIANT EverGlow & One Coat 7',
+                desc: 'Universal submicron hybrid composite paired with high-bond adhesive and fine sculpting instruments for seamless polish.',
+                bg: '#ffffff',
+                fit: 'cover' as const,
+              },
+            ].map((item, idx) => (
+              <FadeIn key={idx} delay={idx * 0.1}>
+                <div
+                  style={{
+                    background: '#ffffff',
+                    borderRadius: '1.5rem',
+                    overflow: 'hidden',
+                    border: '1px solid rgba(15, 23, 42, 0.08)',
+                    boxShadow: '0 14px 35px rgba(15, 23, 42, 0.06)',
+                    height: '100%',
+                    display: 'flex',
+                    flexDirection: 'column',
+                  }}
+                >
+                  <div
+                    style={{
+                      position: 'relative',
+                      width: '100%',
+                      aspectRatio: '4 / 3',
+                      background: item.bg,
+                    }}
+                  >
+                    <Image
+                      src={item.img}
+                      alt={item.alt}
+                      fill
+                      sizes="(max-width: 768px) 100vw, 33vw"
+                      style={{ objectFit: item.fit }}
+                    />
+                  </div>
+                  <div style={{ padding: '1.5rem', flex: 1 }}>
+                    <span
+                      style={{
+                        display: 'inline-block',
+                        fontSize: '0.75rem',
+                        fontWeight: 700,
+                        textTransform: 'uppercase',
+                        letterSpacing: '0.05em',
+                        color: '#0073e6',
+                        marginBottom: '0.5rem',
+                      }}
+                    >
+                      {item.tag}
+                    </span>
+                    <h3
+                      style={{
+                        fontSize: '1.15rem',
+                        fontWeight: 800,
+                        color: '#0f172a',
+                        marginBottom: '0.5rem',
+                      }}
+                    >
+                      {item.title}
+                    </h3>
+                    <p
+                      style={{
+                        fontSize: '0.92rem',
+                        color: '#475569',
+                        lineHeight: 1.65,
+                        margin: 0,
+                      }}
+                    >
+                      {item.desc}
+                    </p>
+                  </div>
+                </div>
+              </FadeIn>
+            ))}
           </div>
         </div>
       </section>

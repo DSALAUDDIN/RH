@@ -63,7 +63,7 @@ ${f.a}
 - **Email**: ${banani.email}
 - **Operating Hours**: ${banani.hoursDisplay}
 - **Catchment Areas Served**: Banani, Gulshan 1, Gulshan 2, Baridhara Diplomatic Zone, Mohakhali, Dhaka Cantonment (DOHS), Nikunja, Uttara, Bashundhara R/A, Niketan, Tejgaon, Dhanmondi.
-- **Key Facilities**: On-site 3D CBCT low-radiation scanner, private consultation suite isolated from treatment operatory, zero shared chair time.
+- **Key Facilities**: 3D intraoral scanning (CBCT imaging arranged via a nearby diagnostic partner when clinically required; in-house CBCT is not currently available), private consultation suite isolated from treatment operatory, dedicated appointment-based scheduling.
 
 ### RH Dental Care — Banasree (Flagship Hospital & Digital Lab)
 - **Role**: Full-service multidisciplinary dental hospital and master digital lab for comprehensive family dentistry, surgical interventions, and multi-disciplinary dental rehabilitation.

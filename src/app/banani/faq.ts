@@ -14,7 +14,7 @@ export const bananiFaq: FaqItem[] = [
   },
   {
     q: 'Do I need an appointment to visit the Banani branch?',
-    a: `Yes. Banani is appointment-focused to ensure zero waiting time and dedicated one-on-one attention. Call ${BRANCHES.banani.phoneDisplay} or send a WhatsApp message to confirm a slot. If you need same-day emergency assessment, Banasree can accommodate you where clinical capacity allows.`,
+    a: `Yes. Banani uses an appointment-based scheduling system designed to minimize waiting times and provide dedicated one-on-one attention. Call ${BRANCHES.banani.phoneDisplay} or send a WhatsApp message to confirm a slot. If you need same-day emergency assessment, Banasree can accommodate you where clinical capacity allows.`,
   },
   {
     q: 'Is there 3D imaging at the Banani branch?',

@@ -134,11 +134,11 @@ const specialtiesData: SpecialtyCardItem[] = [
     id: 'digital-imaging',
     title: 'Precision 3D Diagnostics',
     category: 'Diagnostics',
-    desc: 'High-resolution, ultra-low-radiation 3D CBCT imaging for anatomical nerve tracking, sinus mapping, and bone density evaluation.',
+    desc: 'CBCT imaging, when clinically required, is arranged through a nearby diagnostic partner for nerve tracking, sinus mapping, and bone density evaluation.',
     path: '/specialties/3d-imaging',
     color: '#0284c7',
     image: imagingImg,
-    equipmentBadge: 'On-Site 3D CBCT',
+    equipmentBadge: 'Partner 3D CBCT',
   },
   {
     id: 'dental-tourism',
@@ -216,8 +216,8 @@ export default function SpecialtiesPage() {
             }}
           >
             Explore our specialized clinical departments across our Banani and Banasree facilities.
-            Every treatment is supported by authentic hospital-grade instrumentation, 3D CBCT
-            diagnostics, and our on-site CAD/CAM digital laboratory.
+            Every treatment is supported by authentic hospital-grade instrumentation, partner 3D CBCT
+            diagnostics when clinically required, and our on-site CAD/CAM digital laboratory.
           </p>
         </div>
       </section>

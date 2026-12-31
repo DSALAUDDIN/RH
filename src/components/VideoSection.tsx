@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState, useRef, useCallback } from 'react';
+import React, { useState, useRef, useCallback, useEffect } from 'react';
 import {
   Play,
   Pause,
@@ -27,6 +27,18 @@ export default function VideoSection() {
 
   const videoSrc = '/assets/videos/hero.mp4';
   const poster = '/assets/branches/banasree/reception.webp';
+
+  useEffect(() => {
+    const v = videoRef.current;
+    if (!v) return;
+    v.muted = true;
+    const playPromise = v.play();
+    if (playPromise !== undefined) {
+      playPromise
+        .then(() => setIsPlaying(true))
+        .catch(() => setIsPlaying(false));
+    }
+  }, []);
 
   const togglePlay = useCallback((e?: React.MouseEvent) => {
     e?.stopPropagation();
@@ -133,7 +145,7 @@ export default function VideoSection() {
             loop
             muted={isMuted}
             playsInline
-            preload="metadata"
+            preload="auto"
             aria-label="Banasree Flagship Dental Hospital full video tour"
           />
 

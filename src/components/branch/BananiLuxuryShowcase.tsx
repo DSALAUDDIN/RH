@@ -105,8 +105,8 @@ export default function BananiLuxuryShowcase() {
           </h2>
 
           <p className="cinema-lead">
-            Dhaka’s premier appointment-only dental destination. Experience discrete 1-on-1 consultations
-            with Dr. Hasan Mehedi (BMDC 5169), on-site 3D imaging diagnostics, and zero waiting time.
+            Dhaka’s appointment-only private dental suite. Experience 1-on-1 consultations
+            with Dr. Hasan Mehedi (BMDC 5169), 3D digital intraoral scanning, and dedicated appointment scheduling.
           </p>
         </div>
 
@@ -191,9 +191,9 @@ export default function BananiLuxuryShowcase() {
               <span className="theater-kicker gold">
                 Private Practice · {BRANCHES.banani.streetAddress}
               </span>
-              <h3 className="theater-location-title">Executive Operatory &amp; 3D Imaging Suite</h3>
+              <h3 className="theater-location-title">Executive Operatory &amp; Digital Scan Suite</h3>
               <p className="theater-location-sub">
-                In-house 3D digital imaging, computer-guided implants, reserved basement parking, and strict 1-patient-at-a-time scheduling.
+                3D intraoral scanning, computer-guided implant planning (with CBCT arranged via diagnostic partner when required), reserved basement parking, and 1-patient-at-a-time scheduling.
               </p>
             </div>
 
@@ -227,7 +227,7 @@ export default function BananiLuxuryShowcase() {
         <div className="cinema-features-strip">
           <div className="feature-pill-item">
             <Scan size={15} className="feature-pill-icon gold" />
-            <span>In-House 3D Imaging Diagnostics</span>
+            <span>3D Intraoral Scanning &amp; Partner CBCT</span>
           </div>
           <div className="feature-pill-item">
             <Car size={15} className="feature-pill-icon gold" />
@@ -235,7 +235,7 @@ export default function BananiLuxuryShowcase() {
           </div>
           <div className="feature-pill-item">
             <ShieldCheck size={15} className="feature-pill-icon gold" />
-            <span>1 Patient at a Time · Zero Waiting</span>
+            <span>1 Patient at a Time · Appointment-Based</span>
           </div>
         </div>
       </div>

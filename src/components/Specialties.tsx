@@ -6,7 +6,8 @@ import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
 import './Specialties.css';
 
-import rootCanalImg from '../assets/specialties/root-canal_new.png';
+import rootCanalRealImg from '../assets/specialties/microscopic-endodontics-real.png';
+import crownAnatomyImg from '../assets/specialties/crown-anatomy.png';
 import gumCareImg from '../assets/specialties/gum-care_new.png';
 import kidsCareImg from '../assets/specialties/kids-care.jpg';
 import dentalTourismImg from '../assets/specialties/dental_tourism.png';
@@ -16,7 +17,7 @@ import alignerTrayClinic from '../assets/specialties/instruments/aligner-tray-cl
 import implantOsstemKit from '../assets/specialties/instruments/implant-osstem-kit.jpg';
 import zirconiaCrownMirror from '../assets/specialties/zirconia-crown-mirror.jpg';
 import bracesPliers from '../assets/specialties/instruments/braces-orthodontic-pliers.jpg';
-import fillingCompositeKit from '../assets/specialties/instruments/filling-composite-kit.jpg';
+import zirconiaCompositeVeneersImg from '../assets/specialties/zirconia-composite-veneers.png';
 
 const clinicsBanners = [
   {
@@ -38,7 +39,7 @@ const clinicsBanners = [
   {
     title: 'Zirconia Smile Design',
     desc: 'Natural-looking zirconia crowns and veneers crafted in our on-site master digital lab — strong, biocompatible and aesthetically precise.',
-    image: zirconiaCrownMirror,
+    image: crownAnatomyImg,
     category: 'Aesthetics',
     featured: false,
     slug: '/zirconia-crown',
@@ -46,7 +47,7 @@ const clinicsBanners = [
   {
     title: 'Microscopic Endodontics',
     desc: 'Root canal treatment performed under an operating microscope — seeing the canal rather than feeling for it is what makes the difference.',
-    image: rootCanalImg,
+    image: rootCanalRealImg,
     category: 'Endodontics',
     featured: false,
     slug: '/root-canal',
@@ -76,9 +77,9 @@ const clinicsBanners = [
     slug: '/kids-care',
   },
   {
-    title: 'Zirconia Veneers & Bonding',
-    desc: 'Achieve a naturally beautiful, long-lasting smile with ultra-thin premium zirconia veneers, designed and milled on site.',
-    image: fillingCompositeKit,
+    title: 'Zirconia & Composite Veneers',
+    desc: 'Achieve a naturally beautiful, long-lasting smile with ultra-thin zirconia and direct composite veneers, designed and crafted on site.',
+    image: zirconiaCompositeVeneersImg,
     category: 'Aesthetics',
     featured: true,
     slug: '/zirconia-veneers',

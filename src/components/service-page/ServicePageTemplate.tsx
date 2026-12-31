@@ -173,7 +173,7 @@ export default function ServicePageTemplate({
                 <ArrowRight size={14} />
               </Link>
               <Link href="/dr-shimia" className="spt-team-link">
-                <span>View Dr. Simia Binte Taher Profile</span>
+                <span>View Dr. Shimia Binte Taher Profile</span>
                 <ArrowRight size={14} />
               </Link>
               <Link href="/team" className="spt-team-link">

@@ -6,6 +6,8 @@ import Image from 'next/image';
 import Link from 'next/link';
 import aiImplants from '../assets/promotions/ai_implants.png';
 import aiVeneers from '../assets/promotions/ai_veneers.png';
+import implantFrontToothCase from '../assets/implants/implant-front-tooth-case.png';
+import zirconiaCapBeforeAfter from '../assets/specialties/zirconia-cap-before-after.png';
 
 export default function BeforeAfter() {
   return (
@@ -365,6 +367,160 @@ export default function BeforeAfter() {
                 }}
               >
                 Explore Smile Design <ArrowRight size={16} />
+              </Link>
+            </div>
+          </motion.div>
+
+          {/* Case 5: Single Front Tooth Implant */}
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ delay: 0.3 }}
+            style={{
+              background: '#fff',
+              borderRadius: '24px',
+              overflow: 'hidden',
+              boxShadow: '0 10px 30px rgba(0,0,0,0.05)',
+              border: '1px solid #e2e8f0',
+            }}
+          >
+            <div style={{ position: 'relative', width: '100%', height: '380px', background: '#f1f5f9' }}>
+              <Image
+                src={implantFrontToothCase}
+                alt="Dental Implant Front Tooth Restored Before and After at RH Dental Care"
+                fill
+                style={{ objectFit: 'contain' }}
+              />
+              <div
+                style={{
+                  position: 'absolute',
+                  top: '16px',
+                  right: '16px',
+                  background: 'rgba(15, 23, 42, 0.9)',
+                  padding: '6px 14px',
+                  borderRadius: '50px',
+                  fontSize: '0.75rem',
+                  fontWeight: 800,
+                  color: '#ffffff',
+                  backdropFilter: 'blur(4px)',
+                }}
+              >
+                Dental Implant
+              </div>
+            </div>
+            <div style={{ padding: '2rem' }}>
+              <h3
+                style={{
+                  fontSize: '1.25rem',
+                  fontWeight: 800,
+                  color: '#0f172a',
+                  marginBottom: '0.5rem',
+                }}
+              >
+                Anterior Dental Implant Restoration
+              </h3>
+              <p
+                style={{
+                  color: '#64748b',
+                  fontSize: '0.95rem',
+                  lineHeight: 1.6,
+                  marginBottom: '1.5rem',
+                }}
+              >
+                Single missing front tooth replaced with a custom-shaded implant crown for natural
+                gum contour and seamless smile harmony.
+              </p>
+              <Link
+                href="/implants"
+                style={{
+                  color: '#0284c7',
+                  fontWeight: 700,
+                  display: 'inline-flex',
+                  alignItems: 'center',
+                  gap: '6px',
+                  fontSize: '0.95rem',
+                  textDecoration: 'none',
+                }}
+              >
+                Learn about Implants <ArrowRight size={16} />
+              </Link>
+            </div>
+          </motion.div>
+
+          {/* Case 6: Zirconia Cap Before & After */}
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ delay: 0.35 }}
+            style={{
+              background: '#fff',
+              borderRadius: '24px',
+              overflow: 'hidden',
+              boxShadow: '0 10px 30px rgba(0,0,0,0.05)',
+              border: '1px solid #e2e8f0',
+            }}
+          >
+            <div style={{ position: 'relative', width: '100%', height: '380px', background: '#ffffff' }}>
+              <Image
+                src={zirconiaCapBeforeAfter}
+                alt="Zirconia Cap Restoration Before and After at RH Dental Care"
+                fill
+                style={{ objectFit: 'contain' }}
+              />
+              <div
+                style={{
+                  position: 'absolute',
+                  top: '16px',
+                  right: '16px',
+                  background: 'rgba(15, 23, 42, 0.9)',
+                  padding: '6px 14px',
+                  borderRadius: '50px',
+                  fontSize: '0.75rem',
+                  fontWeight: 800,
+                  color: '#ffffff',
+                  backdropFilter: 'blur(4px)',
+                }}
+              >
+                Zirconia Cap
+              </div>
+            </div>
+            <div style={{ padding: '2rem' }}>
+              <h3
+                style={{
+                  fontSize: '1.25rem',
+                  fontWeight: 800,
+                  color: '#0f172a',
+                  marginBottom: '0.5rem',
+                }}
+              >
+                Full-Arch Zirconia Crown Restoration
+              </h3>
+              <p
+                style={{
+                  color: '#64748b',
+                  fontSize: '0.95rem',
+                  lineHeight: 1.6,
+                  marginBottom: '1.5rem',
+                }}
+              >
+                Strong, biocompatible zirconia crowns restoring bite strength and natural enamel
+                aesthetics.
+              </p>
+              <Link
+                href="/zirconia-crown"
+                style={{
+                  color: '#0284c7',
+                  fontWeight: 700,
+                  display: 'inline-flex',
+                  alignItems: 'center',
+                  gap: '6px',
+                  fontSize: '0.95rem',
+                  textDecoration: 'none',
+                }}
+              >
+                Explore Zirconia Crowns <ArrowRight size={16} />
               </Link>
             </div>
           </motion.div>

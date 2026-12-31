@@ -181,9 +181,9 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
     technology:
       'RH Dental Care has its own digital CAD/CAM-supported dental laboratory, focused on zirconia-related prosthetic work. In-house digital scanning, design coordination, and laboratory fabrication help shorten communication and turnaround for suitable crowns, bridges, and implant-supported prosthetic components. This can allow selected prosthetic stages to be completed in a comparatively short time and reduce dependence on external laboratories. Actual delivery time depends on case complexity, materials, component compatibility, clinical verification, and workload. Not every implant system or prosthetic component is automatically compatible; suitability is checked before fabrication.',
     clinicalTeam: {
-      lead: 'Dr. B.M. Rafiqul Hasan Mehedi & Dr. Simia Binte Taher',
+      lead: 'Dr. B.M. Rafiqul Hasan Mehedi & Dr. Shimia Binte Taher',
       description:
-        'Dr. B.M. Rafiqul Hasan Mehedi holds BDS and MPH qualifications, postgraduate training in Oral & Maxillofacial Surgery and Prosthodontics, and additional training in implantology, digital implantology, sinus grafting, orthodontics, and laser dentistry. Dr. Simia Binte Taher serves as Chief Consultant (Oral & Dental Surgery), with BDS and postgraduate dental training. Clinical responsibilities are allocated according to the required procedure, qualifications, and case needs. Approximately 16 doctors collectively provide patient care across the two branches.',
+        'Dr. B.M. Rafiqul Hasan Mehedi holds BDS and MPH qualifications, postgraduate training in Oral & Maxillofacial Surgery and Prosthodontics, and additional training in implantology, digital implantology, sinus grafting, orthodontics, and laser dentistry. Dr. Shimia Binte Taher serves as Chief Consultant (Oral & Dental Surgery), with BDS and postgraduate dental training. Clinical responsibilities are allocated according to the required procedure, qualifications, and case needs. Approximately 16 doctors collectively provide patient care across the two branches.',
     },
     benefitsAndRisks: {
       benefits:
@@ -247,9 +247,9 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
     technology:
       'RH Dental Care has its own digital CAD/CAM-supported dental laboratory, focused on zirconia-related prosthetic work. In-house digital scanning, design coordination, and laboratory fabrication help shorten communication and turnaround for suitable crowns, bridges, and implant-supported prosthetic components. This can allow selected prosthetic stages to be completed in a comparatively short time and reduce dependence on external laboratories. Actual delivery time depends on case complexity, materials, component compatibility, clinical verification, and workload. Not every implant system or prosthetic component is automatically compatible; suitability is checked before fabrication.',
     clinicalTeam: {
-      lead: 'Dr. B.M. Rafiqul Hasan Mehedi & Dr. Simia Binte Taher',
+      lead: 'Dr. B.M. Rafiqul Hasan Mehedi & Dr. Shimia Binte Taher',
       description:
-        'Dr. B.M. Rafiqul Hasan Mehedi holds BDS and MPH qualifications, postgraduate training in Oral & Maxillofacial Surgery and Prosthodontics, and additional training in implantology, digital implantology, sinus grafting, orthodontics, and laser dentistry. Dr. Simia Binte Taher serves as Chief Consultant (Oral & Dental Surgery), with BDS and postgraduate dental training. Clinical responsibilities are allocated according to the required procedure, qualifications, and case needs.',
+        'Dr. B.M. Rafiqul Hasan Mehedi holds BDS and MPH qualifications, postgraduate training in Oral & Maxillofacial Surgery and Prosthodontics, and additional training in implantology, digital implantology, sinus grafting, orthodontics, and laser dentistry. Dr. Shimia Binte Taher serves as Chief Consultant (Oral & Dental Surgery), with BDS and postgraduate dental training. Clinical responsibilities are allocated according to the required procedure, qualifications, and case needs.',
     },
     benefitsAndRisks: {
       benefits:
@@ -378,7 +378,7 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
     clinicalTeam: {
       lead: 'Dr. B.M. Rafiqul Hasan Mehedi & Aesthetic Restorative Team',
       description:
-        'Dr. B.M. Rafiqul Hasan Mehedi has extensive postgraduate training in prosthodontics, aesthetic restorations, and CAD/CAM zirconia workflows. Together with Dr. Simia Binte Taher and the master ceramists, each smile design is clinically planned for long-term health and aesthetics.',
+        'Dr. B.M. Rafiqul Hasan Mehedi has extensive postgraduate training in prosthodontics, aesthetic restorations, and CAD/CAM zirconia workflows. Together with Dr. Shimia Binte Taher and the master ceramists, each smile design is clinically planned for long-term health and aesthetics.',
     },
     benefitsAndRisks: {
       benefits:
@@ -497,7 +497,7 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
     technology:
       'RH Dental Care integrates clinical assessment with available digital intraoral scanning and coordinated laboratory support when appropriate. The in-house CAD/CAM laboratory focuses on zirconia-related prosthetics and is not necessary for every procedure.',
     clinicalTeam: {
-      lead: 'Dr. B.M. Rafiqul Hasan Mehedi & Dr. Simia Binte Taher',
+      lead: 'Dr. B.M. Rafiqul Hasan Mehedi & Dr. Shimia Binte Taher',
       description:
         'Dr. B.M. Rafiqul Hasan Mehedi has trained in laser dentistry applications for soft-tissue sculpting, periodontal decontamination, and aesthetic gingivectomy. All procedures follow strict laser safety protocols.',
     },
@@ -561,9 +561,9 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
     technology:
       'RH Dental Care integrates clinical assessment with child-friendly techniques, digital low-radiation radiography, and coordinated laboratory support when appropriate. The in-house CAD/CAM laboratory focuses on zirconia-related prosthetics and is not necessary for every pediatric procedure.',
     clinicalTeam: {
-      lead: 'Dr. Simia Binte Taher & Paediatric Dental Team',
+      lead: 'Dr. Shimia Binte Taher & Paediatric Dental Team',
       description:
-        'Dr. Simia Binte Taher serves as Chief Consultant (Oral & Dental Surgery) with dedicated focus on gentle pediatric care and child behavioral management. Our Banasree hospital features facilities for comprehensive child dental treatment.',
+        'Dr. Shimia Binte Taher serves as Chief Consultant (Oral & Dental Surgery) with dedicated focus on gentle pediatric care and child behavioral management. Our Banasree hospital features facilities for comprehensive child dental treatment.',
     },
     benefitsAndRisks: {
       benefits: 'Early treatment reduces pain and infection risk and supports healthy development.',
@@ -631,7 +631,7 @@ export const SERVICE_PAGES: Record<string, ServicePageData> = {
     clinicalTeam: {
       lead: 'Dr. B.M. Rafiqul Hasan Mehedi & Multidisciplinary Team',
       description:
-        'Full mouth reconstructions are led personally by Dr. B.M. Rafiqul Hasan Mehedi (Prosthodontics & Oral Surgery) and Dr. Simia Binte Taher, in direct collaboration with our master laboratory technicians to reconstruct chewing function, vertical dimension, and natural aesthetics.',
+        'Full mouth reconstructions are led personally by Dr. B.M. Rafiqul Hasan Mehedi (Prosthodontics & Oral Surgery) and Dr. Shimia Binte Taher, in direct collaboration with our master laboratory technicians to reconstruct chewing function, vertical dimension, and natural aesthetics.',
     },
     benefitsAndRisks: {
       benefits:

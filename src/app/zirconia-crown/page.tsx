@@ -27,7 +27,8 @@ import BranchCTA from '@/components/branch/BranchCTA';
 import './zirconia.css';
 
 import heroImg from '@/assets/specialties/zirconia_new.png';
-import zirconiaImg from '@/assets/specialties/zirconia-crown-real.png';
+import zirconiaImg from '@/assets/specialties/zirconia-lab-showcase.png';
+import crownAnatomyImg from '@/assets/specialties/crown-anatomy.png';
 import digitalImg from '@/assets/specialties/zirconia_digital_workflow.png';
 import RelatedGuidesCluster from '@/components/seo/RelatedGuidesCluster';
 
@@ -696,21 +697,45 @@ export default function ZirconiaCrownPage() {
             <FadeIn delay={0.2}>
               <div style={{ position: 'sticky', top: '100px' }}>
                 <div
-                  className="imp-what-img"
                   style={{
-                    height: '360px',
-                    borderRadius: '2rem',
-                    overflow: 'hidden',
+                    display: 'grid',
+                    gridTemplateColumns: '1fr 1fr',
+                    gap: '1rem',
                     marginBottom: '2.5rem',
                   }}
                 >
-                  <Image
-                    src={digitalImg}
-                    alt="Digital zirconia crown CAD/CAM workflow"
-                    fill
-                    sizes="50vw"
-                    style={{ objectFit: 'cover' }}
-                  />
+                  <div
+                    className="imp-what-img"
+                    style={{
+                      height: '300px',
+                      borderRadius: '1.5rem',
+                      overflow: 'hidden',
+                    }}
+                  >
+                    <Image
+                      src={digitalImg}
+                      alt="Digital zirconia crown CAD/CAM workflow"
+                      fill
+                      sizes="(max-width: 1024px) 50vw, 25vw"
+                      style={{ objectFit: 'cover' }}
+                    />
+                  </div>
+                  <div
+                    className="imp-what-img"
+                    style={{
+                      height: '300px',
+                      borderRadius: '1.5rem',
+                      overflow: 'hidden',
+                    }}
+                  >
+                    <Image
+                      src={crownAnatomyImg}
+                      alt="Zirconia crown anatomy on 3D-printed model at RH Dental Care"
+                      fill
+                      sizes="(max-width: 1024px) 50vw, 25vw"
+                      style={{ objectFit: 'cover' }}
+                    />
+                  </div>
                 </div>
 
                 <h3

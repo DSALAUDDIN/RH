@@ -16,9 +16,9 @@ const PATH = '/zirconia-veneers';
 // Metadata lives in the layout because the page is a client component.
 
 export const metadata: Metadata = pageMeta({
-  title: 'Dental Veneers in Dhaka · Porcelain & Zirconia Smiles',
+  title: 'Zirconia & Composite Veneers in Dhaka · Digital Smile Design',
   description:
-    'Veneers at RH Dental Care, Dhaka: digital smile design, a mock-up you can see before preparation, and what is actually removed.',
+    'Zirconia & Composite Veneers at RH Dental Care, Dhaka: digital smile design, a mock-up you can see before preparation, and minimally invasive aesthetic bonding.',
   path: PATH,
 });
 
@@ -28,10 +28,10 @@ export default function Layout({ children }: { children: React.ReactNode }) {
       <JsonLd
         nodes={[
           medicalProcedureSchema({
-            name: 'Dental Veneers',
+            name: 'Zirconia & Composite Veneers',
             kind: 'TherapeuticProcedure',
             description:
-              'Thin ceramic or zirconia shells bonded to the front surface of teeth to change their shape, shade or alignment, planned with a digital smile design mock-up.',
+              'Thin ceramic, zirconia, or direct composite shells bonded to the front surface of teeth to change their shape, shade or alignment, planned with a digital smile design mock-up.',
             path: PATH,
             bodyLocation: 'Front teeth',
           }),
@@ -41,7 +41,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
             description: metadata.description as string,
             about: ID.procedure(PATH),
           }),
-          breadcrumbs({ name: 'Veneers', path: PATH }),
+          breadcrumbs({ name: 'Zirconia & Composite Veneers', path: PATH }),
           faqSchema(veneersFaq),
         ]}
       />

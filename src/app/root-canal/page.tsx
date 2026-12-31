@@ -39,6 +39,8 @@ import heroImg from '@/assets/rootcanal/root-cover.jpeg';
 import contentImg from '@/assets/rootcanal/microscope.png';
 import otImg from '@/assets/clinic-operatory-real.jpg';
 import newImg from '@/assets/rootcanal/img.png';
+import endoFilesXrayImg from '@/assets/rootcanal/endodontic-files-xray.jpg';
+import rubberDamImg from '@/assets/rootcanal/rubber-dam-isolation.jpg';
 import JsonLd from '@/components/seo/JsonLd';
 import { faqSchema, publishedFaq } from '@/lib/seo/schema';
 import { rootCanalFaq } from '@/lib/treatment-faq';
@@ -107,7 +109,7 @@ function RCVideo() {
         autoPlay
         preload="auto"
       >
-        <source src="/assets/videos/hero.mp4" type="video/mp4" />
+        <source src="/assets/videos/root-canal-clinical.mp4" type="video/mp4" />
       </video>
       <div className="rc-video-controls">
         <button
@@ -213,8 +215,9 @@ export default function RootCanalPage() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.4 }}
           >
-            Single-visit, microscope-guided, comfort-focused. Modern endodontics that saves your
-            natural tooth — completed in one precise appointment.
+            Microscope-guided, comfort-focused endodontics. Single-visit root canal treatment is
+            available for suitable cases following clinical assessment; complex infections may
+            require additional appointments.
           </motion.p>
           <motion.div
             className="rc-hero-stats"
@@ -263,7 +266,7 @@ export default function RootCanalPage() {
           <div className="rc-trust-inner">
             {[
               { icon: <ShieldCheck size={20} />, text: 'Comfort Under Local Anaesthesia' },
-              { icon: <Clock size={20} />, text: 'Single Visit — Full Treatment' },
+              { icon: <Clock size={20} />, text: 'Single Visit for Suitable Cases' },
               { icon: <Microscope size={20} />, text: 'Microscope-Guided Precision' },
               { icon: <Globe size={20} />, text: 'Optimised for International Patients' },
             ].map((t, i) => (
@@ -472,10 +475,10 @@ export default function RootCanalPage() {
               <div className="rc-tech-icon" style={{ background: '#e0f2fe', color: '#0ea5e9' }}>
                 <ScanLine size={26} />
               </div>
-              <div className="rc-tech-title">CBCT (3D Imaging)</div>
+              <div className="rc-tech-title">CBCT (3D Imaging · Diagnostic Partner)</div>
               <p className="rc-tech-desc">
-                Detailed three-dimensional view of tooth anatomy, infections, and surrounding bone —
-                ensuring accurate diagnosis and precise treatment planning.
+                When clinically required, 3D CBCT imaging is arranged through a nearby diagnostic
+                partner for detailed anatomical evaluation (in-house CBCT is not currently available).
               </p>
               <div className="rc-tech-line" style={{ background: '#0ea5e9' }} />
             </motion.div>
@@ -639,6 +642,96 @@ export default function RootCanalPage() {
         </div>
       </section>
 
+      {/* Clinical Precision & Isolation Showcase */}
+      <section className="imp-section imp-section-white">
+        <div className="container">
+          <FadeIn>
+            <div className="imp-section-header">
+              <span className="imp-label">
+                <Microscope size={14} /> Real Clinical Standards
+              </span>
+              <h2 className="imp-title">
+                Endodontic Isolation &amp; <span className="imp-accent">Instrumentation</span>
+              </h2>
+              <p className="imp-subtitle">
+                Every root canal at RH Dental Care follows strict aseptic isolation and
+                radiograph-guided canal shaping for predictable long-term healing.
+              </p>
+            </div>
+          </FadeIn>
+
+          <div
+            style={{
+              display: 'grid',
+              gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))',
+              gap: '2rem',
+            }}
+          >
+            <FadeIn delay={0.1}>
+              <div
+                style={{
+                  background: '#f8fafc',
+                  borderRadius: '1.5rem',
+                  overflow: 'hidden',
+                  border: '1px solid rgba(15, 23, 42, 0.08)',
+                  boxShadow: '0 16px 40px rgba(15, 23, 42, 0.06)',
+                }}
+              >
+                <div style={{ position: 'relative', width: '100%', aspectRatio: '4 / 3' }}>
+                  <Image
+                    src={endoFilesXrayImg}
+                    alt="Endodontic K-files and canal instruments verified against digital dental radiograph at RH Dental Care"
+                    fill
+                    sizes="(max-width: 768px) 100vw, 50vw"
+                    style={{ objectFit: 'cover' }}
+                  />
+                </div>
+                <div style={{ padding: '1.5rem' }}>
+                  <h3 style={{ fontSize: '1.15rem', fontWeight: 800, color: '#0f172a', marginBottom: '0.5rem' }}>
+                    Radiograph-Guided Canal Shaping
+                  </h3>
+                  <p style={{ fontSize: '0.95rem', color: '#475569', lineHeight: 1.65, margin: 0 }}>
+                    Color-coded ISO endodontic files matched to digital X-ray measurements ensure
+                    complete cleaning to the exact root apex.
+                  </p>
+                </div>
+              </div>
+            </FadeIn>
+
+            <FadeIn delay={0.2}>
+              <div
+                style={{
+                  background: '#f8fafc',
+                  borderRadius: '1.5rem',
+                  overflow: 'hidden',
+                  border: '1px solid rgba(15, 23, 42, 0.08)',
+                  boxShadow: '0 16px 40px rgba(15, 23, 42, 0.06)',
+                }}
+              >
+                <div style={{ position: 'relative', width: '100%', aspectRatio: '4 / 3' }}>
+                  <Image
+                    src={rubberDamImg}
+                    alt="Rubber dam isolation clamp kit and single-tooth isolation during root canal treatment at RH Dental Care"
+                    fill
+                    sizes="(max-width: 768px) 100vw, 50vw"
+                    style={{ objectFit: 'cover' }}
+                  />
+                </div>
+                <div style={{ padding: '1.5rem' }}>
+                  <h3 style={{ fontSize: '1.15rem', fontWeight: 800, color: '#0f172a', marginBottom: '0.5rem' }}>
+                    100% Rubber Dam Isolation
+                  </h3>
+                  <p style={{ fontSize: '0.95rem', color: '#475569', lineHeight: 1.65, margin: 0 }}>
+                    Strict rubber dam isolation protects the airway and keeps the root canal system
+                    completely free of saliva and bacterial contamination.
+                  </p>
+                </div>
+              </div>
+            </FadeIn>
+          </div>
+        </div>
+      </section>
+
       {/* Video — portrait */}
       <section className="rc-video-section">
         <div className="rc-vid-orb rc-vid-orb-1" />
@@ -734,7 +827,7 @@ export default function RootCanalPage() {
                     {
                       icon: <Layers size={18} />,
                       title: 'Biocompatible Filling',
-                      desc: 'Ensures a durable, hermetic seal to prevent reinfection permanently.',
+                      desc: 'Aims to eliminate infection, seal the root canal system and reduce the risk of reinfection; long-term success depends on clinical condition, restoration quality and ongoing oral care.',
                       bg: 'linear-gradient(135deg, #0ea5e9, #0284c7)',
                     },
                     {

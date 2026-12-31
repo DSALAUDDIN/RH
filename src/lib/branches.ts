@@ -269,12 +269,12 @@ export const BRANCHES: Record<BranchId, Branch> = {
         h: 746,
       },
       {
-        src: '/assets/branches/banasree/microscope.webp',
-        alt: 'A clinician at an endodontic operating microscope at RH Dental Care Banasree, beneath the operating light.',
+        src: '/assets/branches/banasree/consultation-room.jpg',
+        alt: 'Private consultation and treatment planning suite at RH Dental Care Banasree.',
         caption:
-          'The endodontic microscope. In a molar, seeing a canal rather than feeling for it is what separates a root canal that lasts from one that has to be redone.',
-        w: 883,
-        h: 615,
+          'Consultation suite at Banasree. Digital scans, radiographs and treatment options are reviewed one-on-one before any procedure begins.',
+        w: 1600,
+        h: 1200,
       },
       {
         src: '/assets/branches/banasree/surgical-room.webp',

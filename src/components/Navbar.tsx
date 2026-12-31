@@ -62,7 +62,7 @@ export default function Navbar() {
           desc: 'Premium smile restoration',
         },
         {
-          name: 'Zirconia Veneers',
+          name: 'Zirconia & Composite Veneers',
           path: '/zirconia-veneers',
           icon: '💎',
           desc: 'Flawless smile transformation',
